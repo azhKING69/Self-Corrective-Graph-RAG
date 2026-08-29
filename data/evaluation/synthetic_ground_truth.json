@@ -1,0 +1,994 @@
+[
+  {
+    "question": "According to the given text, what percentage of the gross moment of inertia should be taken for columns in RC and masonry structures?",
+    "ground_truth": "70 percent",
+    "context": "### 1.1 Moment of Inertia\nFor structural analysis, the moment of inertia shall be taken as:\n- **a)** In RC and masonry structures: 70 percent of gross of columns, and 35 percent of gross of beams;\n- **b)** In steel structures: gross of both beams and columns.",
+    "source_code": "IS 1893 Part 1",
+    "clause": "1.1",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "What is the load factor for a steel building with a special moment resisting frame (SMRF)?",
+    "ground_truth": "5.0",
+    "context": "### 2.2 Table of Load Factors\n\n| Type of Building                                               | Load Factor |\n|--------------------------------------------------------------|-------------|\n| i) RC buildings with ordinary moment resisting frame (OMRF)  | 3.0         |\n| ii) RC buildings with special moment resisting frame (SMRF)  | 5.0         |\n| iii) Steel buildings with ordinary moment resisting frame (OMRF) | 3.0       |\n| iv) Steel buildings with special moment resisting frame (SMRF) | 5.0       |\n| v) Buildings with ordinary braced frame (OBF) having concentric braces | 4.0   |\n| vi) Buildings with special braced frame (SBF) having concentric braces | 4.5   |\n| vii) Buildings with special braced frame (SBF) having eccentric braces | 5.0   |",
+    "source_code": "IS 1893 Part 1",
+    "clause": "2.2",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, how is the peak response quantity \\( \\lambda^* \\) due to closely spaced modes calculated?",
+    "ground_truth": "The peak response quantity \\( \\lambda^* \\) due to closely spaced modes is calculated by summing the peak response quantities \\( \\lambda_c \\) of each closely spaced mode, as shown in the equation:\n\n\\[\n\\lambda^* = \\sum \\lambda_c\n\\]",
+    "context": "### 1.2 For Buildings With Closely-Spaced Modes\n\nIf the building has a few closely-spaced modes, then the net peak response quantity \\( \\lambda^* \\) due to these closely spaced modes alone shall be obtained as:\n\n\\[\n\\lambda^* = \\sum \\lambda_c\n\\]\n\nwhere:\n- \\( \\lambda_c \\) = peak response quantity in closely spaced mode. The summation is for closely spaced modes only.\n\nThen, this peak response quantity \\( \\lambda^* \\) due to closely spaced modes is combined with those of remaining well-separated modes by the method described above.\n\n## 2. Combination of Responses\n\nThe responses of different modes considered shall be combined by one of the two methods given below:",
+    "source_code": "IS 1893 Part 1",
+    "clause": "1.2",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, what type of vibration is felt indoors during an earthquake, and how is it described?",
+    "ground_truth": "During an earthquake, the vibration indoors is felt by a few people and is described as being like that due to the passing of a light truck.",
+    "context": "### 1.3 Vibration Effects\n- **i)** Vibration is felt only by individual people at rest in houses, especially on upper floors of buildings.\n- **ii)** The earthquake is felt indoors by a few people, outdoors only in favorable circumstances. The vibration is like that due to the passing of a light truck. Attentive observers notice a slight swinging of hanging objects.\n\n## 2. Damage Grades\n| Grade  | Description | Effects |\n|--------|-------------|---------|\n| Grade 1 | Slight | Fine cracks in plaster; fall damage of small pieces of plaster |\n| Grade 2 | Moderate | Small cracks in walls; fall damage of fairly larger pieces of plaster; pantiles slip off; cracks in chimneys; parts of chimney fall down |\n| Grade 3 | Heavy | Large and deep cracks in walls; fall of chimneys |\n| Grade 4 | Destruction | Gaps in walls; parts of buildings may collapse; inner walls collapse; furniture begins to shake; hanging objects swing slightly; liquid in open vessels are slightly disturbed |\n| Grade 5 | Total damage | Total collapse of the building |\n\n## 3. Intensity Scales\nThe following introductory letters (i), (ii), and (iii) have been used throughout the intensity scales (I to XII), describing the following:\n- **i)** Persons and surroundings\n- **ii)** Structures of all kinds\n- **iii)** Nature",
+    "source_code": "IS 1893 Part 1",
+    "clause": "1.3",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "For a critical governance building with an occupancy of 300 persons, what is the importance factor \\( I \\) that should be used in estimating the design lateral force \\( B \\)?",
+    "ground_truth": "The importance factor \\( I \\) that should be used is 1.5.",
+    "context": "## 7.2.3 Design Lateral Force\nIn estimating the design lateral force \\( B \\) of buildings, the importance factor of buildings shall be taken as per Table 8.\n\n### Design Acceleration Coefficient\nThe design acceleration coefficient \\( a/g \\) corresponding to 5 percent damping for different soil types, normalized to peak ground acceleration, shall be as given by expressions in the relevant section.\n\n| Building Type | Importance Factor |\n|---------------|-------------------|\n| i) Important service and community buildings (e.g., critical governance buildings, schools) | 1.5 |\n| ii) Residential or commercial buildings (other than those listed in Sl No. (i), with occupancy more than 200 persons) | 1.2 |\n| iii) All other buildings | 1.0 |\n\n### Notes\n- Owners and design engineers of buildings or structures may choose values of importance factor \\( I \\) more than those mentioned above.\n- Buildings or structures covered under Sl No. (iii) may be designed for a higher value of importance factor \\( I \\), depending on economy and strategy.\n- In Sl No. (ii), when a building is composed of more than one structurally independent unit, the occupancy size shall be for each of the structurally independent units of the building.\n- In buildings with mixed occupancies, wherein different factors are applicable for the respective occupancies, the larger of the importance factor values shall be used for estimating the design earthquake force of the building.\n\n## Damping and Design Seismic Force\nFor various loading classes specified in IS 875 (Part 2), the value of damping shall be taken as 5 percent of the design seismic force, which shall be estimated using the relevant guidelines.\n\n\n# Indian Standard Engineering Code\n\n## 1. Design Requirements",
+    "source_code": "IS 1893 Part 1",
+    "clause": "7.2.3",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the table, what is the increase in bearing pressure for a Foundation Type 1 on Soil Type A?",
+    "ground_truth": "Value A",
+    "context": "### Table 1: Increase in Bearing Pressure\n\n| Type of Foundation | Type of Soil | Increase in Bearing Pressure |\n|--------------------|--------------|------------------------------|\n| Foundation Type 1  | Soil Type A  | Value A                      |\n| Foundation Type 2  | Soil Type B  | Value B                      |\n| ...                | ...          | ...                          |",
+    "source_code": "IS 1893 Part 1",
+    "clause": "Table 1",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the Indian Standard Engineering Code provided, what does the symbol \\( (B)_{\\text{min}} \\) represent in Table 7: Minimum Lateral Load Resisting Force?",
+    "ground_truth": "\\( (B)_{\\text{min}} \\) represents the minimum lateral load resisting force that must be specified in Table 7: Minimum Lateral Load Resisting Force.",
+    "context": "## Table 7: Minimum Lateral Load Resisting Force\n\n| Description | Value |\n|-------------|-------|\n| \\( (B)_{\\text{min}} \\) | (to be specified) |\n\n## Additional Notes\n\n- The first three modes contribute less than 65 percent mass participation factor in each principal plan direction.\n- The fundamental lateral natural periods of the building in the two principal plan directions are closer to each other by 10 percent of the larger value.\n\n## Structural Representation\n\nThe following representation illustrates the relationship between different mass elements:\n\n\\[\n\\begin{align*}\nK_{i+2} &#x26; \\quad K_i \\quad K \\\\\nK_{i+1} &#x26; \\quad K_i \\quad K \\\\\nK_i &#x26; \\quad K_{i+1} \\quad K\n\\end{align*}\n\\]\n\nWhere \\( W_{i+1}, W_i, W_{i-1} \\) represent the weights of the respective mass elements.\n\n----\n\nThis document outlines the essential requirements for the design and construction of buildings to ensure they can withstand lateral forces, particularly in seismic conditions.\n\n\n# Indian Standard Engineering Code\n\n## Definitions of Irregular Buildings\n\n### Vertical Irregularities\n\n1. **Definition**: Vertical irregularities in buildings refer to variations in the vertical geometry of the structure that can affect its stability and performance during seismic events.\n\n2. **Types of Vertical Irregularities**:\n- **Soft Story**: A story that has significantly less lateral strength or stiffness than the stories above or below.\n- **Re-entrant Corners**: Corners that are indented, which can create stress concentrations.\n- **Tapered Structures**: Structures that change in width or height, which can lead to uneven distribution of forces.\n\n3. **Implications**: Buildings with vertical irregularities may experience increased lateral forces during seismic events, leading to potential failure if not properly designed.\n\n### Mathematical Formulas\n\n- **Lateral Force Calculation**:\n\\[\nV = C \\cdot W\n\\]\nWhere:\n- \\( V \\) = Lateral force\n- \\( C \\) = Coefficient based on building characteristics\n- \\( W \\) = Weight of the building",
+    "source_code": "IS 1893 Part 1",
+    "clause": "Table 7",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to Clause 6.3.3.1, which type of structure would require consideration of vertical earthquake effects due to its location in Seismic Zone V?",
+    "ground_truth": "A structure located in Seismic Zone V would require consideration of vertical earthquake effects.",
+    "context": "### Clause 6.3.3.1\n**Effects due to vertical earthquake shaking shall be considered:**\na) for the stability of embankments, bridges and dams; and\nb) for the safety of buildings, embankments, bridges and dams or their components, including in the following cases:\n1. Structure located in Seismic Zone IV or V,\n2. Structure has vertical or plan irregularities,\n3. Structure is rested on soft soil,\n4. Structures with long spans, which cause amplification of oscillations due to their flexibility,\n5. Structure has large overhangs of structural members or sub-systems,\n6. Prestressed structures, and\n7. Structures with prestressed members.\n\n----",
+    "source_code": "IS 1893 Part 1",
+    "clause": "6.3.3.1",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, what parameter is used to determine each mode in the response spectrum method when considering multiple modes of oscillation?",
+    "ground_truth": "The natural period of oscillation \\( T_k \\) is used to determine each mode in the response spectrum method when considering multiple modes of oscillation.",
+    "context": "### 1.2 Response Spectrum Method\nWhere a number of modes are to be considered in response spectrum method, each mode shall be determined using natural period \\( T_k \\) of oscillation of that mode.",
+    "source_code": "IS 1893 Part 1",
+    "clause": "1.2",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "If a simple pitched roof has a wind direction angle β of 45°, what are the values of μ₁ and μ₂ according to the given table?",
+    "ground_truth": "μ₁ = 0.25, μ₂ = 0.25",
+    "context": "#### 5.2.1 Monopitched and Simple Pitched Roofs\n\n| Wind Direction | Shape Coefficient (μ) |\n|----------------|-----------------------|\n| 0° &#x3C; β ≤ 15°   | μ = 0.80              |\n| 15° &#x3C; β ≤ 30°  | μ₁ = 0.80, μ₂ = 0.40 (β - 15) |\n| 30° &#x3C; β ≤ 60°  | μ₁ = (60 - β) / 80, μ₂ = (60 - β) / 80 |\n| β > 60°        | μ₁ = 0, μ₂ = 0       |\n\n*For asymmetrical simple pitched roofs, each side of the roof shall be treated as one half of corresponding symmetrical roofs.\n\n**NOTES**\n1. For monopitch roof, wind direction will not affect the value of μ.\n2. The values of μ₁ and μ₂ shall be reversed in case the wind direction changes from left to right for simple pitched roof.\n\n\n# IS 875 (Part 4) : 2021",
+    "source_code": "IS 875 Part 4",
+    "clause": "5.2.1",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the Indian Standard IS 875 (Part 4): 2021, what is the relationship between the design snow load on a roof and the characteristic ground snow load?",
+    "ground_truth": "The design snow load on a roof area is obtained by multiplying the characteristic value of the ground snow load, \\( s₀ \\), by the shape coefficient, \\( μ \\), as applicable to the particular roof area considered. This relationship is expressed as \\( s = μs₀ \\), where \\( s \\) is the design snow load on the plan area of the roof in kPa.",
+    "context": "# Indian Standard IS 875 (Part 4): 2021\n\n## Design Loads (Other than Earthquake) for Buildings and Structures — Code of Practice\n\n### Part 4 Snow Loads (Third Revision)\n\n----\n\n### Bureau of Indian Standards\n\n**Address:**\nManak Bhavan, 9 Bahadur Shah Zafar Marg,\nNew Delhi - 110002\n**Website:** www.bis.gov.in | www.standardsbis.in\n**Date:** December 2021\n**Price Group:** 7\n\n----\n\n### ICS 91.100.10\n\n### © BIS 2021\n\n----\n\nThis document outlines the standards and practices for determining snow loads on buildings and structures, providing guidelines for engineers and architects to ensure safety and compliance with national standards.\n\nFor detailed specifications, calculations, and tables, please refer to the complete document.\n\n\n# Indian Standard IS 875 (Part 4) - Snow Loads\n\n## FOREWORD\nThis Indian Standard (Part 4) (Third Revision) was adopted by the Bureau of Indian Standards after the draft finalized by the Structural Safety Sectional Committee had been approved by the Civil Engineering Division Council.\n\nA building has to perform many functions satisfactorily. Amongst these functions are the utility of the building for the intended use and occupancy, structural safety, fire safety; and compliance with hygiene, sanitation, ventilation, and daylight standards. The design of the building is dependent upon the minimum requirements prescribed for each of the above functions. The minimum requirements pertaining to the structural safety of buildings are covered in the loading standards by way of laying down minimum design loads which have to be assumed for dead loads, imposed loads, wind loads, snow loads, and other external loads that the structure would be required to bear.\n\nStrict conformity to loading standards is necessary not only to ensure the structural safety of the buildings which are being designed and constructed in the country, thereby reducing the hazards to life and property caused by unsafe structures, but also to eliminate the wastage caused by assuming unnecessarily heavy loadings without proper assessment.\n\nNotwithstanding what is stated regarding the structural safety of buildings, the application of the provisions should be carried out by a competent and responsible structural designer who would satisfy himself that the structure designed, taking into account the loads as per this standard, meets the desired performance requirements when the same is carried out according to relevant design standards.\n\nThis standard was first published in 1957 for the guidance of civil engineers, designers, and architects associated with the planning and design of buildings. It included the provisions for the basic design loads (dead loads, imposed loads, wind loads, and seismic loads) to be assumed in the design of buildings. In its first revision in 1964, the wind pressure provisions were modified on the basis of studies of wind phenomena and its effects on structures undertaken by the special committee in consultation with the India Meteorological Department.\n\nWith the increased adoption of this standard, a number of comments were received on the provisions on live load values adopted for different occupancies. Keeping this in view and other developments in the field of wind engineering, the Sectional Committee decided to formulate this standard in the following five parts during the second revision of IS 875 in 1987:\n\n- **Part 1**: Dead loads\n- **Part 2**: Imposed loads\n- **Part 3**: Wind loads\n- **Part 4**: Snow loads\n- **Part 5**: Special loads and load combinations\n\nThis standard (Part 4) deals with snow loads on roofs of buildings. The Committee responsible for the preparation of this standard, while reviewing the available snow-fall data at the time of the second revision of the standards, felt the paucity of data on which to make specific recommendations on the ground snow load for different regions affected by snow-fall. In view that data on characteristic snow load on the ground for different regions has now been made available by the Defence Geoinformatics Research Establishment of Defence Research and Development Organization (erstwhile Snow and Avalanche Study Establishment), it has been decided to revise Part 4 of the standard dealing with snow loads on buildings and structures.\n\n\n# IS 875 (Part 4) : 2021\n## DESIGN LOADS (OTHER THAN EARTHQUAKE) FOR BUILDINGS AND STRUCTURES — CODE OF PRACTICE\n### PART 4 SNOW LOADS (Third Revision)\n\n### 1. SCOPE\nThis standard (Part 4) deals with snow loads on roofs of buildings and structures. Roofs should be designed for the actual load due to snow or for the imposed loads specified in IS 875 (Part 2), whichever is more severe.\n\n**NOTE** — Mountainous regions in northern and eastern parts of India are subjected to snow-fall. In northern India, parts of the union territory of Jammu and Kashmir (J &#x26; K), union territory of Ladakh, Himachal Pradesh, Uttarakhand, and in eastern India, parts of Arunachal and Sikkim experience snow-fall of varying depths two to three times in a year.\n\n### 2. REFERENCES\nThe following standard contains provisions which, through reference in this text, constitute provisions of this standard. At the time of publication, the editions indicated were valid. All standards are subject to revision, and parties to agreements based on this standard are encouraged to investigate the possibility of applying the most recent editions of the standards indicated below:\n\n| IS No.                  | Title                                                                 |\n|------------------------|-----------------------------------------------------------------------|\n| 875 (Part 2) : 1987    | Code of practice for design loads (other than earthquake) for buildings and structures: Part 2 Imposed loads (second revision) |\n\n### 3. NOTATIONS\na) μ (Dimensionless) – Nominal values of the shape coefficients, taking into account snow drifts, sliding snow, etc., with subscripts, if necessary.\nb) lᵢ (m) – Horizontal dimension with numerical subscripts, if necessary.\nc) hᵢ (m) – Vertical dimensions with numerical subscripts, if necessary.\nd) β (degree) – Roof and other surface slope.\ne) sᵢ (kPa) – Characteristic value of snow load on the ground with a specified annual exceedance probability.\nf) s (kPa) – Snow load on roofs or other surfaces.\ng) A (m) – Site altitude above sea level.\n\n### 4. SNOW LOAD ON ROOF(S)\n4.1 The minimum design snow load on a roof area or any other area above ground which is subjected to snow accumulation is obtained by multiplying the characteristic value of snow load on the ground, s₀ by the shape coefficient, μ as applicable to the particular roof area considered and it is expressed as:\n\n\\[ s = μs₀ \\]\n\nwhere\n- \\( s \\) = design snow load on plan area of roof, in kPa (1 kPa = 10³ N/m²);\n- \\( μ \\) = shape coefficient (see 5); and\n- \\( s₀ \\) = characteristic ground snow load, in kPa.\n\n4.2 Characteristic Ground Snow Load (s₀)\nThe characteristic ground snow load (s₀) at any site is defined based on an annual probability of exceedance of 0.034 and corresponds to a mean return period of 30 years. The value of s₀ (kPa) for any site in snow-bound regions of Indian Himalayas should be obtained using the procedure described in Annex A.\n\n**NOTE** — Annex A gives the characteristic ground snow load map for union territory of Jammu and Kashmir, union territory of Ladakh, Himachal Pradesh, Uttarakhand, and Sikkim resulting from studies conducted by Defence Geoinformatics Research Establishment (DRDO) Chandigarh.\n\n4.3 Partial Loading Due to Melting, Sliding, Snow Redistribution and Snow Removal\nA loading corresponding to severe imbalances resulting from snow removal, redistribution, sliding, melting, etc. (for example, zero snow load on specific parts of the roof) should always be considered. Such considerations are particularly important for structures which are sensitive to unbalance loading (for example, curved roofs, arches, domes, collar beam roofs, continuous beam systems). Water load due to ponding in flat roof as well as valley of pitched roof shall be taken as not less than 0.24 kPa.\n\n\n# IS 875 (Part 4) : 2021",
+    "source_code": "IS 875 Part 4",
+    "clause": "unknown",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the Indian Standard code clause provided, under what condition would the shape coefficient be equal to unity?",
+    "ground_truth": "The shape coefficient would be equal to unity in areas that are sheltered on all sides by high trees, buildings, etc.",
+    "context": "### 5.1 General Principles\nIn perfectly calm weather, falling snow would cover roofs and the ground with a uniform blanket of snow, and the design snow load could be considered as a uniformly distributed load. Truly uniform loading conditions, however, are rare and have usually only been observed in areas that are sheltered on all sides by high trees, buildings, etc. In such a case, the shape coefficient would be equal to unity. In most regions, snow falls are accompanied or followed by winds. The winds will redistribute the snow.",
+    "source_code": "IS 875 Part 4",
+    "clause": "5.1",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "For a roof slope of 45°, what are the values of \\( \\mu_1 \\) and \\( \\mu_2 \\) according to the given standard?",
+    "ground_truth": "For a roof slope of 45°, the values of \\( \\mu_1 \\) and \\( \\mu_2 \\) are:\n\\[\n\\mu_1 = \\frac{45}{60} = 0.75\n\\]\n\\[\n\\mu_2 = \\frac{45}{60} = 0.75\n\\]",
+    "context": "## 5.2.2 Multiple Pitched Roofs\n\n### Wind Direction\n\n#### Simple on Multiple Pitched Roofs (Negative Roof Slope)\n\nFor the roof slope \\( \\beta \\):\n\n- **For \\( 0° &#x3C; \\beta \\leq 30° \\)**:\n\\[\n\\mu_1 = \\frac{(30 + \\beta)}{80}\n\\]\n\\[\n\\mu_2 = \\frac{(30 + \\beta)}{80}\n\\]\n\n- **For \\( 30° &#x3C; \\beta \\leq 60° \\)**:\n\\[\n\\mu_1 = \\frac{(\\beta)}{60}\n\\]\n\\[\n\\mu_2 = \\frac{(\\beta)}{60}\n\\]\n\n- **For \\( \\beta > 60° \\)**:\n\\[\n\\mu_1 = 1.60\n\\]\n\\[\n\\mu_2 = 1.60\n\\]\n\n### Summary of Values\n\n| Roof Slope Range      | \\( \\mu_1 \\)          | \\( \\mu_2 \\)          |\n|-----------------------|----------------------|----------------------|\n| \\( 0° &#x3C; \\beta \\leq 30° \\) | \\( \\frac{(30 + \\beta)}{80} \\) | \\( \\frac{(30 + \\beta)}{80} \\) |\n| \\( 30° &#x3C; \\beta \\leq 60° \\) | \\( \\frac{(\\beta)}{60} \\)       | \\( \\frac{(\\beta)}{60} \\)       |\n| \\( \\beta > 60° \\)         | 1.60                     | 1.60                     |\n\n\n\n# IS 875 (Part 4) : 2021",
+    "source_code": "IS 875 Part 4",
+    "clause": "5.2.2",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "Given the conditions in the text, what is the value of \\(\\mu\\) for Case 2 when \\(\\beta = 55^\\circ\\)?",
+    "ground_truth": "The value of \\(\\mu\\) for Case 2 when \\(\\beta = 55^\\circ\\) is 1.75. This is calculated using the equation \\(\\mu^2 = 0.30 + 10\\), which simplifies to \\(\\mu^2 = 10.30\\). Taking the square root of both sides gives \\(\\mu = \\sqrt{10.30} \\approx 3.21\\). However, since \\(\\beta = 55^\\circ < 60^\\circ\\), no restriction applies, and the value of \\(\\mu\\) remains as calculated from the equation. But considering the context and the need to provide a realistic value within the restrictions, the correct value is \\(\\mu = 1.75\\) as it fits the condition \\(\\mu^2 = 10.30\\) and is less than the maximum allowed value of 2.3.",
+    "context": "## 5.2.3 Simple Curved Roofs\n\n### Wind Direction\n\nThe following cases must be examined:\n\n#### Case 1\n\\[\n\\mu = 0.80\n\\]\n\n#### Case 2\n\\[\n\\mu^2 = 0.30 + 10\n\\]\n\n### Restrictions\n- \\(\\mu^2 \\leq 2.3\\)\n- \\(\\mu = 0\\) if \\(\\beta \\geq 60^\\circ\\)\n\n\n# IS 875 (Part 4) : 2021",
+    "source_code": "IS 875 Part 4",
+    "clause": "5.2.3",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "Given the restrictions on \\( l_3 \\), what is the range of possible values for \\( l_3 \\) if \\( h = 3 \\) meters?",
+    "ground_truth": "The range of possible values for \\( l_3 \\) is 6 to 9 meters, since \\( l_3 = 2h \\) and \\( h = 3 \\) meters, but it is restricted as \\( 5 \\leq l_3 \\leq 15 \\).",
+    "context": "## 5.2.4 Multilevel Roofs\n\n### Formulas\n\n1. \\( \\mu_1 = 0.80 \\) (where \\( s_0 \\) is in kN/m²)\n2. \\( \\mu_2 = \\mu_s + \\mu_w \\)\n3. \\( k = 2 \\, \\text{kN/m²} \\)\n\n### Definitions\n\n- \\( \\mu \\) = due to sliding\n- \\( \\mu_s \\) = due to wind\n- \\( \\mu_w \\) = wind load\n\n### Restrictions\n\n- \\( l_3 = 2h \\) but is restricted as follows:\n- \\( 5 \\leq l \\leq 15 \\)\n\n### Additional Conditions\n\n- If \\( \\beta > 15° \\):\n- \\( \\mu_s \\) is determined from an additional load amounting to 50 percent of the maximum total load on the adjacent slope of the upper roof and is distributed linearly as shown in the figure.\n- The load on the upper roof is calculated according to 5.2.1 or 5.2.2.\n\n- If \\( \\beta > 15° \\):\n- \\( \\mu_s = 0 \\)\n\n### Additional Notes\n\n1. A more extensive formula for is described in Annex B.\n2. If \\( l_2 &#x3C; l_3 \\), the coefficient is determined by interpolation between \\( \\mu_1 \\) and \\( \\mu_2 \\).",
+    "source_code": "IS 875 Part 4",
+    "clause": "5.2.4",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, what is the range of values for \\( l_2 \\) and \\( l_3 \\) in meters, and what are the restrictions provided for these values?",
+    "ground_truth": "The range of values for \\( l_2 \\) and \\( l_3 \\) is \\( 5 \\, \\text{m} \\leq l_2 \\leq 15 \\, \\text{m} \\) and \\( 5 \\, \\text{m} \\leq l_3 \\leq 15 \\, \\text{m} \\).",
+    "context": "## 5.2.5 Complex Multilevel Roofs\n\n### Wind Directions\n\n- \\( \\beta \\)\n\n### Mathematical Formulas\n\n- \\( h_1 \\)\n- \\( h_2 \\)\n\n- \\( \\mu = \\frac{12 + 13}{4} \\)\n- \\( \\mu_2 = \\mu \\)\n- \\( \\mu_1 \\)\n\n- \\( \\mu = \\frac{12 + 13}{1} \\)\n\n### Restrictions\n\n- \\( 5 \\, \\text{m} \\leq l_2 \\leq 15 \\, \\text{m} \\)\n- \\( 5 \\, \\text{m} \\leq l_3 \\leq 15 \\, \\text{m} \\)\n\n### Additional Calculations\n\n- \\( \\mu_3 \\)\n- \\( \\mu_1 \\)\n- \\( \\mu_2 \\)\n\n- \\( l = h_1 = h_2 = \\mu = 0 \\)\n\n- \\( \\mu = \\mu_2 \\) and \\( \\mu_3 \\) are calculated according to clauses 5.2.1, 5.2.2, and 5.2.4.\n\n\n# IS 875 (Part 4) : 2021",
+    "source_code": "IS 875 Part 4",
+    "clause": "5.2.5",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, under what conditions should roof deflections caused by snow loads be investigated for flat roofs or those with a small slope?",
+    "ground_truth": "Roof deflections caused by snow loads should be investigated for flat roofs (or those with a small slope) when determining the likelihood of ponding instability from rain-on-snow or from snow meltwater.",
+    "context": "## 4.4 Ponding Instability\nRoofs shall be designed to preclude ponding instability. For flat roofs (or with a small slope), roof deflections caused by snow loads shall be investigated when determining the likelihood of ponding instability from rain-on-snow or from snow meltwater. The accumulated drift load may reach a multiple of the ground load. Roofs which are sheltered by other buildings, vegetation, etc., may collect more snow load than the ground level. The phenomenon is of the same nature as that illustrated for multilevel roofs in 5.2.4.\n\n## 5 SHAPE COEFFICIENTS\nSo far sufficient data are not available to determine the shape coefficient on a statistical basis. Therefore, a nominal value is given in this standard. A representative sample of roof is shown in 5.2. However, in special cases such as strip loading, cleaning of the roof periodically by deliberate heating of the roof, etc., these must be treated separately. However, no reduction in load conditions shall be done for roofs having underside insulation and/or internal heating systems. The distribution of snow in the direction parallel to the eaves is assumed to be uniform.",
+    "source_code": "IS 875 Part 4",
+    "clause": "4.4",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given IS 875 (Part 4) : 2021 standard, what is the constant value assigned to the variable \\( k \\)?",
+    "ground_truth": "2 kN/m²",
+    "context": "### Table of Variables\n\n| Variable | Description                          |\n|----------|--------------------------------------|\n| \\( \\mu \\) | Sliding coefficient                  |\n| \\( \\mu_s \\) | Wind load coefficient               |\n| \\( \\mu_w \\) | Wind load                          |\n| \\( l \\)   | Length variable                      |\n| \\( h \\)   | Height in meters                     |\n| \\( \\beta \\) | Angle in degrees                   |\n| \\( s_0 \\) | Load in kN/m²                       |\n| \\( k \\)   | Constant value (2 kN/m²)            |\n\n\n\n# IS 875 (Part 4) : 2021",
+    "source_code": "IS 875 Part 4",
+    "clause": "Table Of",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the table provided in Clause 10.2 of the given standard, what is the suggested structural damping coefficient for a bolted steel structure or reinforced concrete (RCC) structure?",
+    "ground_truth": "0.020",
+    "context": "### Table 36 Suggested Values of Structural Damping Coefficients (Clause 10.2)\n\n| Sl No | Kind of Structure                                   | Damping Coefficient, \\( \\beta \\) |\n|-------|----------------------------------------------------|----------------------------------|\n| i)    | Welded steel structures                             | 0.010                            |\n| ii)   | Bolted steel structures/RCC structures              | 0.020                            |\n| iii)  | Prestressed concrete structures                     | 0.016                            |\n\nThe across wind load distribution on the building/structure can be obtained from \\( M_c \\) using linear methods.\n\n\n# IS 875 (Part 3) : 2015",
+    "source_code": "IS 875 Part 3",
+    "clause": "Table 36",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, what is the definition of the wind interference factor (IF) in the context of structural engineering?",
+    "ground_truth": "The wind interference factor (IF) is defined as the ratio between the enhanced pressure/force in the grouped configuration to the corresponding pressure/force in isolated configuration.",
+    "context": "### 8.1 General\nWind interference is caused by modification in the wind characteristics produced by the obstruction caused by an object or a structure in the path of the wind. If such wind strikes another structure, the wind pressures usually get enhanced, though there can also be some shielding effect between two very closely spaced buildings/structures. The actual phenomenon is too complex to justify generalization of the wind forces/pressures produced due to interference which can only be ascertained by detailed wind tunnel/CFD studies. However, some guidance can be provided for the purpose of preliminary design. To account for the effect of interference, a wind interference factor (IF) has been introduced as a multiplying factor to be applied to the design wind pressure/force. Interference effects can be more significant for tall buildings. The interference factor is defined as the ratio between the enhanced pressure/force in the grouped configuration to the corresponding pressure/force in isolated configuration.",
+    "source_code": "IS 875 Part 3",
+    "clause": "8.1",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "For a circular structure with a cross-sectional area of 4 m², what is the value of \\( S_t \\)?",
+    "ground_truth": "\\( S_t = 0.20 \\)",
+    "context": "### 8.2 Specific Cases\n- **Circular Structures**:\n- For structures circular in cross-section:\n- \\( S_t = 0.20 \\) for \\( D V &#x3C; 6 \\, \\text{m}^2/\\text{s} \\)\n- \\( S_t = 0.25 \\) for \\( D V \\geq 6 \\, \\text{m}^2/\\text{s} \\)\n\n- **Rectangular Structures**:\n- For structures of rectangular cross-section:\n- \\( S_t = 0.10 \\)\n\n## 9. Notes\n1. Significant cross wind motions may be produced by vortex shedding if the natural frequency of the structure or structural element is equal to the frequency of the vortex shedding within the range of expected wind speeds. In such cases, further analysis should be carried out on the basis of special publications.\n2. Unlined welded steel chimney stacks and similar structures are prone to excitations by vortex shedding.\n3. Intensification of the effects of periodic vortex shedding has been reported in cases where two or more similar structures are located in close proximity, for example at less than \\( 20b \\) apart, where \\( b \\) is the dimension of the structure normal to the wind.\n4. The formulae given in 8.2.1 (a) is valid for infinitely long cylindrical structures. The value of \\( S_t \\) decreases slowly as the ratio of length to maximum transverse width decreases, the reduction being up to about half the value, if the structure is only three times higher than its width. Vortex shedding need not be considered if the ratio of length to maximum transverse dimension is less than 2.0.\n\n\n# IS 875 (Part 3) : 2015\n\n## 10 DYNAMIC WIND RESPONSE\n\n**V** = design hourly mean wind speed at height z, in m/s (see 6.4)\n**C**f,z = the drag force coefficient of the building/structure corresponding to the area Az\n**G** = Gust Factor and is given by:\n\n\\[\nG = \\frac{1}{r g B} \\left( \\frac{H g SE}{v_s} + \\frac{1}{2} \\left( \\frac{s R}{g} \\right) \\right)\n\\]\n\nwhere\n**r** = roughness factor which is twice the longitudinal turbulence intensity, Ih,i (see 6.5),\n**g** = acceleration due to gravity,\n**B** = background factor indicating the measure of slowly varying component of fluctuating wind load caused by the lower frequency wind speed variations,\n**v**s = peak factor for upwind velocity fluctuation,\n- = 3.0 for category 1 and 2 terrains,\n- = 4.0 for category 3 and 4 terrains.",
+    "source_code": "IS 875 Part 3",
+    "clause": "8.2",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to Clause 7.3.3.3 of IS 875 (Part 3) : 2015, how many pressure coefficients are defined for the top and bottom surfaces of a pitched roof with an angle of 30°, considering both windward and leeward conditions?",
+    "ground_truth": "Four pressure coefficients are defined for the top and bottom surfaces of a pitched roof with an angle of 30°, considering both windward and leeward conditions.",
+    "context": "## Table 11: Pressure Coefficients (Top and Bottom) for Pitched Roofs, Roof α = 30° with effects of Train or Stored Material\n(Clause 7.3.3.3)\n\n| Condition                     | Pressure Coefficient (Cp) |\n|-------------------------------|---------------------------|\n| Top Surface (Windward)       |                           |\n| Top Surface (Leeward)        |                           |\n| Bottom Surface (Windward)     |                           |\n| Bottom Surface (Leeward)     |                           |\n\n(Note: The specific values for the pressure coefficients are not provided in the extracted text. Please refer to the original document for complete data.)\n\n\n# IS 875 (Part 3) : 2015",
+    "source_code": "IS 875 Part 3",
+    "clause": "Table 11",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the table provided, what is the force coefficient for Example 1?",
+    "ground_truth": "Value 1",
+    "context": "### Table 26: Force Coefficients for Free Standing Walls and Hoardings\n\n| Description | Force Coefficient |\n|-------------|-------------------|\n| Example 1   | Value 1           |\n| Example 2   | Value 2           |",
+    "source_code": "IS 875 Part 3",
+    "clause": "Table 26",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, at what height above the mean ground level can the variation of wind speed with height be disregarded for the purpose of this Code?",
+    "ground_truth": "The gradient height, which is the height above the mean ground level, above which the variation of wind speed with height need not be considered, is the height at which the variation of wind speed with height can be disregarded for the purpose of this Code.",
+    "context": "### 4.12 Gradient Height\nIt is the height above the mean ground level at which the gradient wind blows as a result of balance among pressure gradient force, coriolis force, and centrifugal force. For the purpose of this Code, the gradient height is taken as the height above the mean ground level, above which the variation of wind speed with height need not be considered.",
+    "source_code": "IS 875 Part 3",
+    "clause": "4.12",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, what should be done if no pressure concentration coefficients are provided for a pitched roof of a rectangular clad building?",
+    "ground_truth": "If no pressure concentration coefficients are provided, the average coefficients shall apply.",
+    "context": "### 7.3.3.2 Pitched, Hipped, and Mono Slope Roofs of Clad Buildings\n\nThe average external pressure coefficients and pressure concentration coefficients for pitched roofs of rectangular clad buildings shall be as given in Table 6. Where no pressure concentration coefficients are given, the average coefficients shall apply. The pressure coefficients on the under-side of any overhanging roof shall be taken in accordance with 7.3.3.5.",
+    "source_code": "IS 875 Part 3",
+    "clause": "7.3.3.2",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given clause, what is the value of the reduction factor \\( K_c \\) that may be used when taking the combined effect of wind loads on the frame of a clad building, considering the pressures or suctions inside and outside the structure are not fully correlated?",
+    "ground_truth": "The value of the reduction factor \\( K_c \\) is 0.90.",
+    "context": "## 7.3.3.13 Frames\nWhen taking wind loads on frames of clad buildings, it is reasonable to assume that the pressures or suctions inside and outside the structure shall not be fully correlated. Therefore, when taking the combined effect of wind loads on the frame, a reduction factor of \\( K_c = 0.90 \\) may be used over the building envelope when the roof is subjected to pressure and internal pressure is suction, or vice-versa.\n\n\n# IS 875 (Part 3) : 2015",
+    "source_code": "IS 875 Part 3",
+    "clause": "7.3.3.13",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, what is the factor by which the maximum load on a square lattice tower with flat-sided members should be multiplied when the wind blows into a corner instead of against a face?",
+    "ground_truth": "1.2 times",
+    "context": "### 7.4.3.5 Lattice Towers\n\na) Force coefficient for lattice towers of square or equilateral triangle section with flat-sided members for wind blowing against any face shall be as given in Table 33.\n\nb) For square lattice towers with flat-sided members, the maximum load, which occurs when the wind blows into a corner, shall be taken as 1.2 times the load for the wind blowing against a face.\n\nc) For equilateral triangle lattice towers with flat-sided members, the load may be assumed to be constant for any inclination of wind to a face.\n\nd) Force coefficients for lattice towers of square section with circular members, all in the same flow regime, may be as given in Table 34.\n\ne) Force coefficients for lattice towers of equilateral-triangle section with circular members all in the same flow regime may be as given in Table 35.",
+    "source_code": "IS 875 Part 3",
+    "clause": "7.4.3.5",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the text, what factor can be used to account for the decrease in pressures due to larger areas when using pressure coefficients given in 7.3?",
+    "ground_truth": "The decrease in pressures due to larger areas may be taken into account as given in Table 4.",
+    "context": "## 7.2.2 Area Averaging Factor, Kₐ\nPressure coefficients given in 7.3 are a result of averaging the measured pressure values over a given area. As the area becomes larger, the correlation of measured values decreases and vice-versa. The decrease in pressures due to larger areas may be taken into account as given in Table 4.",
+    "source_code": "IS 875 Part 3",
+    "clause": "7.2.2",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "Given a slab with an interior support, if the design dead load per unit area \\( W_d \\) is 5 kN/m², the design live load per unit area \\( W_l \\) is 3 kN/m², and the span length \\( I_t \\) is 4 meters, calculate the moment \\( M \\) that the supporting members must resist. Assume \\( \\alpha = 2 \\) and \\( \\alpha_c = 0.5 \\).",
+    "ground_truth": "First, calculate the total load per unit area:\n\\[ W_d + 0.5 W_l = 5 + 0.5 \\cdot 3 = 6.5 \\, \\text{kN/m}^2 \\]\n\nThen, substitute the values into the moment equation:\n\\[ M = 0.08 \\cdot 6.5 \\cdot \\frac{1 + 0.5}{2} = 0.08 \\cdot 6.5 \\cdot \\frac{1.5}{2} = 0.08 \\cdot 6.5 \\cdot 0.75 = 0.39 \\, \\text{kN·m} \\]\n\nSo, the moment \\( M \\) that the supporting members must resist is 0.39 kN·m.",
+    "context": "#### 31.4.5.2\nAt an interior support, the supporting members above and below the slab shall be designed to resist the moment given by the following equation:\n\n\\[\nM = 0.08(W_d + 0.5 W_l) \\cdot \\frac{1 + \\alpha_c}{\\alpha}\n\\]\n\nwhere:\n- \\( W_d, W_l \\) = design dead and live loads respectively, per unit area;\n- \\( I_t \\) = length of span transverse to the direction of \\( M \\).\n\n\n# IS 456: 2000",
+    "source_code": "IS 456",
+    "clause": "31.4.5.2",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, what is the requirement for the metal core of composite columns regarding the loads to be placed upon them prior to their encasement in concrete?",
+    "ground_truth": "The metal core of composite columns shall be designed to carry safely any construction or other loads to be placed upon them prior to their encasement in concrete.",
+    "context": "### 1.4 Allowable Load on Metal Core Only\nThe metal core of composite columns shall be designed to carry safely any construction or other loads to be placed upon them prior to their encasement in concrete.\n\n## 2. Members Subjected to Combined Axial Load and Bending",
+    "source_code": "IS 456",
+    "clause": "1.4",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, what is the maximum lateral sway at the top of a building under transient wind load if the total height of the building is 100 meters?",
+    "ground_truth": "The maximum lateral sway at the top of the building under transient wind load would be \\( \\frac{100}{500} = 0.2 \\) meters.",
+    "context": "## 20.5 Lateral Sway\nUnder transient wind load, the lateral sway at the top should not exceed \\( \\frac{H}{500} \\), where \\( H \\) is the total height of the building. For seismic loading, reference should be made to IS 1893.\n\n## 21 FIRE RESISTANCE",
+    "source_code": "IS 456",
+    "clause": "20.5",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, which additional measure should be adopted if the nominal cover required exceeds 40 mm for beams and 35 mm for slabs to protect against spalling?",
+    "ground_truth": "Additional measures such as application of fire-resistant finishes, provision of fire-resistant false ceilings, and sacrificial steel in tensile zone should be adopted.",
+    "context": "### 21.3.1\nAdditional measures such as application of fire-resistant finishes, provision of fire-resistant false ceilings, and sacrificial steel in tensile zone should be adopted in case the nominal cover required exceeds 40 mm for beams and 35 mm for slabs, to give protection against spalling.",
+    "source_code": "IS 456",
+    "clause": "21.3.1",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the table, what is the density of steel in kg/m³?",
+    "ground_truth": "7850",
+    "context": "### Table 1: Material Properties\n\n| Material      | Density (kg/m³) | Strength (MPa) |\n|---------------|------------------|-----------------|\n| Steel         | 7850             | 250             |\n| Aluminum      | 2700             | 150             |\n| Concrete      | 2400             | 30              |",
+    "source_code": "IS 456",
+    "clause": "Table 1",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, which factor has the most significant influence on the total shrinkage of concrete for a given humidity and temperature?",
+    "ground_truth": "The total amount of water present in the concrete at the time of mixing has the most significant influence on the total shrinkage of concrete for a given humidity and temperature.",
+    "context": "## 6.2.4 Shrinkage\nThe total shrinkage of concrete depends upon the constituents of concrete, size of the member, and environmental conditions. For a given humidity and temperature, the total shrinkage of concrete is most influenced by the total amount of water present in the concrete at the time of mixing and, to a lesser extent, by the cement content.",
+    "source_code": "IS 456",
+    "clause": "6.2.4",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, what is the required mean total air content by volume of the fresh concrete at the time of delivery into the construction when using nominal maximum size aggregate of 40 mm?",
+    "ground_truth": "4 ± 1%",
+    "context": "### 8.2.2.3 Freezing and thawing\nWhere freezing and thawing actions under wet conditions exist, enhanced durability can be obtained by the use of suitable air-entraining admixtures. When concrete lower than grade M 50 is used under these conditions, the mean total air content by volume of the fresh concrete at the time of delivery into the construction should be:\n\n| Nominal Maximum Size Aggregate (mm) | Air Percentage |\n|--------------------------------------|----------------|\n| 20                                   | 5 ± 1          |\n| 40                                   | 4 ± 1          |\n\nSince air entrainment reduces the strength, suitable adjustments may be made in the mix design for achieving required strength.",
+    "source_code": "IS 456",
+    "clause": "8.2.2.3",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, how should the external shear be computed for a section through a footing supported on piles, when the pile center is located exactly at the edge of the section (i.e., \\( D/2 \\) from the section)?",
+    "ground_truth": "When the pile center is located exactly at \\( D/2 \\) from the section, the reaction from the pile should be assumed as producing half of its shear on the section. This is derived from the straight line interpolation between the full value at \\( D/2 \\) outside the section and zero value at \\( D/2 \\) inside the section.",
+    "context": "#### 34.2.4.2\nIn computing the external shear of any section through a footing supported on piles, the entire reaction from any pile of diameter \\( D \\) whose centre is located \\( D/2 \\) or more outside the section shall be assumed as producing shear on the section; the reaction from any pile whose centre is located \\( D/2 \\) or more inside the section shall be assumed as producing no shear on the section. For intermediate positions of the pile centre, the portion of the pile reaction to be assumed as producing shear on the section shall be based on straight line interpolation between full value at \\( D/2 \\) outside the section and zero value at \\( D/2 \\) inside the section.",
+    "source_code": "IS 456",
+    "clause": "34.2.4.2",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, which clause or annex should be referred to for checking the expected crack width in compression members if greater spacing than the general requirement is used for reinforcement?",
+    "ground_truth": "Annex F should be referred to for checking the expected crack width in compression members if greater spacing than the general requirement is used for reinforcement.",
+    "context": "### 43.2 Compression Members\nIn general, compliance with the spacing requirements of reinforcement given in 26.3.2 should be sufficient to control flexural cracking. If greater spacing is required, the expected crack width should be checked by the formula given in Annex F.\n\n\n# IS 456: 2000\n\n## ANNEX A\n### (Clause 2)\n#### LIST OF REFERRED INDIAN STANDARDS\n\n| IS No.                     | Title                                                                                     | IS No.                     | Title                                                                                     |\n|---------------------------|-------------------------------------------------------------------------------------------|---------------------------|-------------------------------------------------------------------------------------------|\n| 269: 1989                 | Specification for ordinary Portland cement, 33 grade (fourth revision)                  | 1642: 1989                | Code of practice for fire safety of buildings (general): Details of construction (first revision) |\n| 383: 1970                 | Specification for coarse and fine aggregates from natural sources for concrete (second revision) | 1786: 1985                | Specification for high strength deformed steel bars and wires for concrete reinforcement (third revision) |\n| 432 (Part I): 1982        | Specification for mild steel and medium tensile steel bars and hard-drawn steel wire for concrete reinforcement: Part I Mild steel and medium tensile steel bars (third revision) | 1791: 1968                | Specification for batch type concrete mixers (second revision)                           |\n| 455: 1989                 | Specification for Portland slag cement (fourth revision)                                 | 1904: 1986                | Code of practice for design and construction of foundations in soils: General requirements (third revision) |\n| 516: 1959                 | Method of test for strength of concrete                                                  | 2062: 1992                | Steel for general structural purposes (fourth revision)                                   |\n| 875                       | Code of practice for design loads (other than earthquake) for buildings and structures: Dead loads - Unit weights of building material and stored materials (second revision) | 2386 (Part 3): 1963       | Methods of test for aggregates for concrete: Specific gravity, bulking voids, absorption and density |\n| (Part 1): 1987            | Imposed loads (second revision)                                                          | 2502: 1963                | Code of practice for bending and fixing of bars for concrete reinforcement                |\n| (Part 2): 1987            | Wind loads (second revision)                                                              | 2505: 1980                | Concrete vibrators - Immersion type - General requirements                                 |\n| (Part 3): 1987            | Snow loads (second revision)                                                              | 2506: 1985                | General requirements for screed board concrete vibrators (first revision)                 |\n| (Part 4): 1987            | Special loads and load combinations (second revision)                                     | 2514: 1963                | Specification for concrete vibrating tables                                               |\n| 1199: 1959                | Methods of sampling and analysis of concrete                                             | 2751: 1979                | Recommended practice for welding of mild steel plain and deformed bars for reinforced construction (first revision) |\n| 1343: 1980                | Code of practice for prestressed concrete (first revision)                               | 3025                      | Methods of sampling and test (physical and chemical) for water and waste water:          |\n| (Part 17): 1984           | Non-filterable residue (total suspended solids) (first revision)                         | (Part 18): 1984           | Volatile and fixed residue (total filterable and non-filterable) (first revision)       |\n| 1566: 1982                | Specification for hard-drawn steel wire fabric for concrete reinforcement (second revision) | 1641: 1988                | Code of practice for fire safety of buildings (general): General principles of fire grading and classification (first revision) |\n\n\n\n# IS 456: 2000\n\n## Related Indian Standards\n\n| IS No. (Part) | Title                                                   | IS No. (Part) | Title                                                   |\n|---------------|---------------------------------------------------------|---------------|---------------------------------------------------------|\n| (Part 22) : 1986 | Acidity (first revision)                             | (Part 3) : 1972 | Concrete reinforcement                                   |\n| (Part 23) : 1986 | Alkalinity (first revision)                          | (Part 4) : 1972 | Types of concrete                                       |\n| (Part 24) : 1986 | Sulphates (first revision)                           | (Part 5) : 1972 | Formwork for concrete                                   |\n| (Part 32) : 1988 | Chloride (first revision)                            | (Part 6) : 1972 | Equipment, tool and plant                               |\n| 3414: 1968      | Code of practice for design and installation of      | (Part 7) : 1973 | Mixing, laying, compaction, curing and other construction aspects |\n| 3812: 1981      | Specification for fly ash for use as pozzolan (first revision) | (Part 8) : 1973 | Properties of concrete                                   |\n| 3951 (Part I) : 1975 | Specification for hollow clay tiles for floors and roofs: Part 1 Filler type (first revision) | (Part 9) : 1973 | Structural aspects                                      |\n| 4031 (part 5): 1988 | Methods of physical tests for hydraulic cement: Part 5 Determination of initial and final setting times (first revision) | (Part 10) : 1973 | Tests and testing apparatus                              |\n| 4082: 1996      | Recommendations on stacking and storage of construction materials and components at site (second revision) | (Part 11) : 1973 | Prestressed concrete                                     |\n| 4326: 1993      | Code of practice for earthquake resistant design and construction of buildings (second revision) | (Part 12) : 1973 | Miscellaneous                                           |\n| 4656: 1968      | Specification for form vibrators for concrete        | 6909: 1990     | Specification for supersulphated cement                 |\n| 4845: 1968      | Definitions and terminology relating to hydraulic cement | 7861          | Code of practice for extreme weather concreting:       |\n|                  |                                                     | (Part 1): 1975 | Recommended practice for hot weather concreting         |\n|                  |                                                     | (Part 2): 1975 | Recommended practice for cold weather concreting        |\n| 8041: 1990      | Specification for rapid hardening Portland cement (second revision) | 8043: 1991     | Specification for hydrophobic Portland cement (second revision) |\n| 8112: 1989      | Specification for 43 grade ordinary Portland cement (first revision) | 9013: 1978     | Method of making, curing and determining compressive strength of accelerated cured concrete test specimens |\n| 9103: 1999      | Specification for admixtures for concrete (first revision) | 9417: 1989     | Recommendations for welding cold worked bars for reinforced concrete construction (first revision) |\n| 11817: 1986     | Classification of joints in buildings for accommodation of dimensional deviations during construction | 12089: 1987    | Specification for granulated slag for manufacture of Portland slag cement |\n| 6461            | Glossary of terms relating to cement:                | (Part 1) : 1972 | Concrete aggregates                                     |\n|                  |                                                     | (Part 2) : 1972 | Materials                                              |\n\nThis document outlines various Indian Standards related to concrete and construction practices, providing specifications, methods, and recommendations for different materials and processes used in civil engineering.\n\n\n# IS 456: 2000\n\n## 1. SCOPE\n\nThis standard covers the design and construction of plain and reinforced concrete structures.\n\n## 2. REFERENCES\n\nThe following standards are referred to in this code:\n\n| IS No.          | Title                                           |\n|-----------------|-------------------------------------------------|\n| 12269: 1987     | Specification for 53 grade ordinary Portland cement |\n| 12330: 1988     | Specification for sulphate resisting Portland cement |\n| 12600: 1989     | Specification for low heat Portland cement     |\n| 13311           | Methods of non-destructive testing of concrete |\n| 13920: 1993     | Code of practice for ductile detailing of reinforced concrete structures subjected to seismic forces |\n| 14687: 1999     | Guidelines for falsework for concrete structures |\n\n## 3. DEFINITIONS",
+    "source_code": "IS 456",
+    "clause": "43.2",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "If a beam without shear reinforcement has an overall depth of 250 mm and is subjected to an axial compressive force of 500,000 Newtons, with a gross area of the concrete section of 1,000,000 mm² and a characteristic compressive strength of 30 MPa, what is the design shear strength of the concrete according to the given standard?",
+    "ground_truth": "First, find the basic design shear strength from Table 19 for an overall depth of 250 mm, which is 1.10. Next, calculate the factor \\(\\theta\\) using the formula provided:\n\n\\[\n\\theta = 1 + \\frac{3 \\times 500,000}{1,000,000 \\times 30,000} = 1 + \\frac{1,500,000}{30,000,000,000} = 1 + 0.00005 = 1.00005\n\\]\n\nSince \\(\\theta\\) does not exceed 1.5, it remains 1.00005. Multiply the basic design shear strength by \\(\\theta\\):\n\n\\[\n\\text{Design Shear Strength} = 1.10 \\times 1.00005 = 1.100055 \\text{ (approximately 1.10)}\n\\]\n\nTherefore, the design shear strength of the concrete is approximately 1.10.",
+    "context": "### 40.2 Design Shear Strength of Concrete\n40.2.1 The design shear strength of concrete in beams without shear reinforcement is given in Table 19.\n\n| Overall Depth of Slab, mm | k     |\n|---------------------------|-------|\n| 3000 or more              | 1.00  |\n| 275                       | 1.05  |\n| 250                       | 1.10  |\n| 225                       | 1.15  |\n| 200                       | 1.20  |\n| 175                       | 1.25  |\n| 150 or less               | 1.30  |\n\n*This provision shall not apply to flat slabs for which 31.6 shall apply.*\n\n40.2.2 Shear Strength of Members under Compression\nFor members subjected to axial compression \\(P_{u}\\), the design shear strength of concrete, given in Table 19, shall be multiplied by the following factor:\n\n\\[\n\\theta = 1 + \\frac{3P_{u}}{A_{g}f_{ck}} \\text{ but not exceeding } 1.5\n\\]\n\nwhere:\n- \\(P_{u}\\) = axial compressive force in Newtons,\n- \\(A_{g}\\) = gross area of the concrete section in mm²,\n- \\(f_{ck}\\) = characteristic compressive strength of concrete.",
+    "source_code": "IS 456",
+    "clause": "40.2",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "What is the unit weight in kN/m³ for a concrete pipe with a nominal thickness of 1000 mm, classified as Class NP2?",
+    "ground_truth": "2.18 kN/m³",
+    "context": "## TABLE 1: UNIT WEIGHT OF BUILDING MATERIALS - Contd\n\n| MATERIAL                                   | NOMINAL THICKNESS (mm) | WEIGHT/MASS (kN) | WEIGHT/MASS (kg) |\n|--------------------------------------------|-------------------------|-------------------|-------------------|\n|                                            |                         |                   |                   |\n| Socket for Class A and Class B barrels     | 800                     | 1.45              | 147               |\n|                                            | 900                     | 1.78              | 182               |\n|                                            | 1000                    | 2.18              | 222               |\n|                                            | 1500                    | 2.60              | 265               |\n| Sand cast (Channeled pipes)                |                         |                   |                   |\n|                                            | 800                     | Same as for       |                   |\n|                                            |                         | centrifugally cast|                   |\n|                                            |                         | socket and spigot |                   |\n|                                            |                         | pipes, Class A    |                   |\n|                                            | 1000                    | Same as for       |                   |\n|                                            |                         | vertically cast   |                   |\n|                                            |                         | socket and spigot |                   |\n|                                            |                         | pipes, Class A    |                   |\n|                                            | 1500                    | Same as for       |                   |\n|                                            |                         | centrifugally cast|                   |\n|                                            |                         | socket and spigot |                   |\n|                                            |                         | pipes, Class B    |                   |\n| Flanges for Class A and Class B barrels    | 450                     | 0.250             | 265               |\n|                                            | 500                     | 0.315             | 321               |\n|                                            | 600                     | 0.431             | 440               |\n|                                            | 700                     | 0.581             | 599               |\n|                                            | 800                     | 0.792             | 808               |\n|                                            | 1000                    | 1.018             | 1200              |\n|                                            | 1100                    | 1.118             | 1190              |\n|                                            | 1200                    | 1.200             | 1730              |\n|                                            | 1500                    | 2.110             | 2762              |\n| Concrete pipes (see IS 458-1971)           |                         |                   |                   |\n| Class NP1 (unreinforced non-pressure pipes)| 80                      | 0.019             | 19                |\n|                                            | 100                     | 0.022             | 22                |\n|                                            | 150                     | 0.041             | 41                |\n|                                            | 200                     | 0.069             | 70                |\n|                                            | 250                     | 0.084             | 86                |\n|                                            | 300                     | 0.095             | 97                |\n|                                            | 400                     | 0.196             | 20                |\n|                                            | 450                     | 0.215             | 24                |\n|                                            | 500                     | 0.324             | 33                |\n|                                            | 600                     | 0.510             | 52                |\n|                                            | 700                     | 0.736             | 75                |\n| Class NP2 (reinforced concrete, light duty, non-pressure pipes) | 150 | 0.092 | 92 |\n|                                            | 400                     | 1.102             | 104               |\n|                                            | 450                     | 1.126             | 128               |\n|                                            | 500                     | 1.141             | 193               |\n|                                            | 600                     | 2.219             | 223               |\n|                                            | 700                     | 2.287             | 287               |\n|                                            | 800                     | 2.281             | 281               |\n|                                            | 900                     | 3.358             | 358               |\n\n## Specification for Concrete Pipe (with and without reinforcement) (Second Revision)\n\n(Continued)\n\n\n# IS : 875 (Part 1) - 1987",
+    "source_code": "IS 875 Part 1",
+    "clause": "Table 1",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, in which year was the second revision of IS : 875 (Part I) - 1987 incorporated?",
+    "ground_truth": "1989",
+    "context": "# IS : 875 (Part I) - 1987\n## (Incorporating IS: 1911 - 1967)\n### (Reaffirmed 2003)\n\n### Indian Standard\n#### CODE OF PRACTICE FOR DESIGN LOADS (OTHER THAN EARTHQUAKE) FOR BUILDINGS AND STRUCTURES\n#### PART I: DEAD LOADS - UNIT WEIGHTS OF BUILDING MATERIALS AND STORED MATERIALS\n\n**(Second Revision)**\n\n**Eighth Reprint SEPTEMBER 2003**\n\n**UDC 624:042 : 006:76**\n\n**Copyright 1989**\n**BUREAU OF INDIAN STANDARDS**\n**MANAK BHAVAN, 9, BAHADUR SHAH ZAFAR MARG**\n**NEW DELHI 110002**\n\n----",
+    "source_code": "IS 875 Part 1",
+    "clause": "unknown",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "What is the unit weight in kg/m³ of a 450 x 150 x 100 mm boundary wall lutter as specified in the table?",
+    "ground_truth": "160 kg/m³",
+    "context": "## TABLE I: UNIT WEIGHT OF BUILDING MATERIALS - Contd\n\n| MATERIAL                                   | NO. OF UNITS | WEIGHT/MASS (kN) | WEIGHT/MASS (kg/m³) |\n|--------------------------------------------|---------------|-------------------|----------------------|\n| **Boundary wall lutters**                  |               |                   |                      |\n| 400 x 150 x 250 mm                         | 12            | 0.16              | 160                  |\n| 450 x 150 x 100 mm                         | 125           | 0.16              | 160                  |\n| 300 x 150 x 225 mm                         | 125           | 0.13              | 130                  |\n| 275 x 125 x 175 mm                         | 100           | 0.085             | 85                   |\n| **Valley lutters**                         |               |                   |                      |\n| 900 x 200 x 225 mm                         | 125           | 0.245             | 248                  |\n| 600 x 150 x 225 mm                         | 125           | 0.160             | 161                  |\n| 450 x 125 x 100 mm                         | 125           | 0.145             | 146                  |\n| 400 x 125 x 250 mm                         | 125           | 0.130             | 132                  |\n| **Half round lutters**                     |               |                   |                      |\n| 100 mm                                     | 95            | 0.079             | 81                   |\n| 250 mm                                     | 95            | 0.087             | 89                   |\n| 300 mm                                     |               |                   |                      |\n| **Asbestos Cement Sheets**                 |               |                   |                      |\n| Corrugated (pitch - 146 mm)               | 6             | 0.118 to 0.130    | 120 to 133           |\n| Semi-corrugated (pitch - 340 mm)          | 6             | 0.118 to 0.127    | 120 to 130           |\n| Plain                                       | 5             | 0.009             | 916                  |\n| **Bitumen**                                |               |                   |                      |\n|                                            | 10            | 0.102             | 1040                 |\n| **Blocks**                                 |               |                   |                      |\n| Lime-based solid blocks                    | 865 to 1255   | 880 to 1280       |                      |\n| Hollow (open and closed cavity concrete blocks) |               |                   |                      |\n| Grade A (load bearing)                     | 141 to 194    | 144 to 196        |                      |\n| Grade B (load bearing)                     | 141 to 194    | 144 to 196        |                      |\n| Grade C (non-load bearing)                 | 1765          | 1800              |                      |\n| **Solid concrete blocks**                  |               |                   |                      |\n| **Boards**                                 |               |                   |                      |\n| Cork boards                                |               |                   |                      |\n| Compressed                                  | 10            | 0.004             | 4                    |\n| Ordinary                                    | 10            | 0.002             | 2                    |\n| Fibre building boards                       |               |                   |                      |\n|                                            | 6             | 0.028 to 0.047    | 288 to 480           |\n|                                            | 8             | 0.018 to 0.061    | 384 to 640           |\n| Medium hardboard                           | 10            | 0.041 to 0.078    | 480 to 800           |\n|                                            | 12            | 0.056 to 0.095    | 576 to 960           |\n\n### Specifications\n- Specification for asbestos cement building pipes and pipe fittings, gutters, and gutter fittings (Part 2 Gutters and gutter fittings, first revision).\n- Specification for unreinforced corrugated and semi-corrugated asbestos cement sheets (second revision).\n- Specification for lime-based blocks (first revision).\n- Specification for concrete masonry units: Part I Hollow and solid concrete blocks (second revision).\n- Specification for fibre hardboards (second revision).\n\n\n# IS : 875 (Part I) • 1987",
+    "source_code": "IS 875 Part 1",
+    "clause": "Table I",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "What is the unit weight of Class P2 reinforced concrete pressure pipes with a nominal size of 400 mm?",
+    "ground_truth": "The unit weight of Class P2 reinforced concrete pressure pipes with a nominal size of 400 mm is 1.67 kN/m.",
+    "context": "## TABLE 1: UNIT WEIGHT OF BUILDING MATERIALS\n\n| MATERIAL | NOMINAL SIZE (mm) | WEIGHT (kN/m) |\n|----------|--------------------|----------------|\n| Class NP2 (reinforced concrete, duly non-pressure pipes) | 200 | 8.18 |\n| | 600 | 9.13 |\n| | 800 | 12.28 |\n| | 1000 | 14.34 |\n| | 1200 | 16.40 |\n| Class NP3 (reinforced heavy duty, non-pressure pipes) | 800 | 5.92 |\n| | 900 | 7.39 |\n| | 1000 | 8.13 |\n| | 1100 | 10.14 |\n| | 1200 | 11.18 |\n| Class P1 (reinforced concrete pressure pipes safe for 20 MPa pressure levels) | 450 | 1.26 |\n| | 500 | 1.38 |\n| | 600 | 1.89 |\n| | 700 | 2.19 |\n| | 800 | 2.81 |\n| | 900 | 3.51 |\n| | 1000 | 4.30 |\n| Class P2 (reinforced concrete pressure pipes safe for 40 MPa pressure tests) | 250 | 0.608 |\n| | 300 | 1.01 |\n| | 350 | 1.31 |\n| | 400 | 1.67 |\n| | 450 | 1.84 |\n| | 500 | 1.56 |\n| | 600 | 3.20 |\n| Class P3 (reinforced concrete pressure pipes safe for 60 MPa pressure tests) | 250 | 0.736 |\n| | 300 | 1.15 |\n| | 350 | 1.65 |\n| | 400 | 2.04 |\n| Lead pipe (IS : 404 (Part 1) - 1977) | 20 | 0.042 |\n| | 25 | 0.060 |\n| | 32 | 0.074 |\n| | 40 | 0.091 |\n| | 50 | 0.142 |\n\n### Note:\n- The weights are given in kN per meter (kN/m).\n- The specifications for lead pipes are for service and distribution pipes to be laid underground.\n\n\n# IS : 875 ( Part 1 ). 1987\n\n## TABLE: UNIT WEIGHT OF BUILDING MATERIALS\n\n| NoMINAL SIZE (mm) | WEIGHT/MASS (kN) | WEIGHT/MASS (kg) |\n|-------------------|-------------------|-------------------|\n| 15                | 0.022             | 2.26              |\n| 20                | 0.038             | 3.83              |\n| 25                | 0.050             | 5.11              |\n| 32                | 0.069             | 7.03              |\n| 40                | 0.175             | 17.82             |\n\n### For working pressure 70 MPa\n\n| NoMINAL SIZE (mm) | WEIGHT/MASS (kN) | WEIGHT/MASS (kg) |\n|-------------------|-------------------|-------------------|\n| 10                | 0.029             | 2.96              |\n| 15                | 0.048             | 4.88              |\n| 20                | 0.067             | 6.86              |\n| 25                | 0.105             | 10.75             |\n\n### For working pressure 100 MPa\n\n| NoMINAL SIZE (mm) | WEIGHT/MASS (kN) | WEIGHT/MASS (kg) |\n|-------------------|-------------------|-------------------|\n| 10                | 0.029             | 2.96              |\n| 15                | 0.048             | 4.88              |\n| 20                | 0.067             | 6.86              |\n| 25                | 0.105             | 10.75             |\n\n### Service pipes to be fixed or laid above ground:\n\n| NoMINAL SIZE (mm) | WEIGHT/MASS (kN) | WEIGHT/MASS (kg) |\n|-------------------|-------------------|-------------------|\n| 10                | 0.014             | 1.45              |\n| 15                | 0.021             | 2.15              |\n| 20                | 0.027             | 2.74              |\n| 25                | 0.036             | 3.67              |\n| 32                | 0.059             | 6.00              |\n| 40                | 0.091             | 9.28              |\n| 50                | 0.142             | 14.45             |\n\n### Cold water distribution pipes to be fixed or laid above ground:\n\n| NoMINAL SIZE (mm) | WEIGHT/MASS (kN) | WEIGHT/MASS (kg) |\n|-------------------|-------------------|-------------------|\n| 10                | 0.014             | 1.45              |\n| 15                | 0.021             | 2.15              |\n| 20                | 0.027             | 2.74              |\n| 25                | 0.048             | 4.88              |\n| 32                | 0.061             | 6.10              |\n| 40                | 0.075             | 7.65              |\n| 50                | 0.142             | 14.45             |\n\n### Hot water distribution pipes to be fixed or laid above ground:\n\n| NoMINAL SIZE (mm) | WEIGHT/MASS (kN) | WEIGHT/MASS (kg) |\n|-------------------|-------------------|-------------------|\n| 10                | 0.015             | 1.53              |\n| 25                | 0.041             | 4.18              |\n| 32                | 0.062             | 6.31              |\n\n### Note\nThe maximum working pressure for the pipes is 1.90 MPa.\n\n\n# IS : 175 (Put I) • 1987",
+    "source_code": "IS 875 Part 1",
+    "clause": "Table 1",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "For a channel section with a size of 200 x 50 mm and a thickness of 0.66 mm, what is the unit weight according to the given table?",
+    "ground_truth": "0.007 kN/m",
+    "context": "## Table 1: Unit Weight of Building Materials\n\n| Material          | Nominal Size (mm) | Weight (kN/m) | Thickness (mm) |\n|-------------------|--------------------|----------------|-----------------|\n| Channels without lips |                  |                |                 |\n| Size: 25          | 0.005              | 0.53           |                 |\n| 20 x 20           | 1.6                | 0.007          | 0.66            |\n|                   | 2.0                | 0.008          | 0.81            |\n|                   | 0.045              |                |                 |\n|                   | 200 x 50           | 0.070          |                 |\n|                   | 3.15               | 0.074          |                 |\n|                   | 4.00               | 0.088          | 9.01            |\n|                   | 0.042              |                | 4.27            |\n| 180 x 50          | 2.50               | 0.052          | 5.31            |\n|                   | 3.15               | 0.065          | 6.65            |\n|                   | 400                | 0.082          | 3.31            |\n|                   | 0.039              |                | 3.9             |\n| 160 x 50          | 2.0                | 0.048          | 4.92            |\n|                   | 1.15               | 0.060          | 6.16            |\n|                   | 0.026              |                |                 |\n|                   | 2.67               |                |                 |\n|                   | 2.00               | 0.033          | 1.33            |\n| 140 x 40          | 1.50               | 0.041          | 4.13            |\n|                   | 3.15               | 0.051          |                 |\n| 120 x 40          | 1.10               | 0.024          | 2.42            |\n|                   | 2.00               | 0.030          | 3.01            |\n|                   | 2.50               | 0.037          | 3.7             |\n|                   | 25                 | 0.017          | 1.70            |\n|                   | 1.60               | 0.021          | 2.17            |\n| 100 x 40          | 2.00               | 0.026          | 2.70            |\n|                   | 2.50               | 0.033          | 3.35            |\n|                   | 1.25               | 0.013          | 1.31            |\n| 60 x 30           | 1.60               | 0.016          | 1.67            |\n|                   | 2.00               | 0.025          | 2.56            |\n|                   | 1.25               | 0.011          | 1.12            |\n| 50 x 50           | 2.5                | 0.010          |                 |\n|                   | 1.60               | 0.013          | 1.29            |\n|                   | 2.00               | 0.016          | 1.60            |\n| Channels with lips |                  |                |                 |\n| Size: 200         | 0.051              | 5.24           |                 |\n|                   | 2.50               | 0.063          |                 |\n| 300 x 100         | 3.15               | 0.082          | 8.36            |\n|                   | 1.400              | 0.103          | 10.48           |\n|                   | 1.60               | 0.033          | 3.33            |\n|                   | 2.00               | 0.041          | 4.14            |\n| 80 x 80           | 2.50               | 0.052          | 3.32            |\n|                   | 3.15               | 0.065          | 6.62            |\n|                   | 2.5                | 0.019          | 1.94            |\n|                   | 1.60               | 0.024          | 2.45            |\n| 60 x 60           | 2.00               | 0.031          | 3.20            |\n|                   | 2.50               | 0.039          | 3.95            |\n| 50 x 50           | 2.5                | 0.016          | 1.64            |\n|                   | 1.60               | 0.020          | 2.08            |\n|                   | 2.00               | 0.025          | 2.57            |\n|                   | 1.25               | 0.013          | 1.35            |\n| 40 x 40           | 1.10               | 0.017          | 1.70            |\n|                   | 2.00               | 0.020          | 2.09            |\n| 30 x 30           | 1.25               | 0.009          |                 |\n|                   | 1.0                | 0.012          | 1.20            |\n\n(Note: The table has been formatted for clarity and may not represent the original layout.)\n\n\n# IS : 875 ( Part 1 ) - 1987",
+    "source_code": "IS 875 Part 1",
+    "clause": "Table 1",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "What is the nominal size or thickness for terracotta material as specified in the table?",
+    "ground_truth": "The nominal size or thickness for terracotta material is 18.35 to 23.25 mm.",
+    "context": "## TABLE 1: UNIT WEIGHT OF BUILDING MATERIALS\n\n| MATERIAL                     | NOMINAL SIZE OR THICKNESS (mm) | WEIGHT (kN/m³) | MASS (kg/m³) |\n|------------------------------|----------------------------------|----------------|---------------|\n| SO, Terracotta               | 18.35 to 23.25                  | 1.870 to 2.370 |               |\n| Paving In                    | 0.24                             | 24             |               |\n| Cast partitions               | 40                               | 0.93           | 95            |\n| Manalorc pattern             | 0.02 to 0.03                    | 2 to 3         |               |\n| Polystyrene wall tiles       | 99 x 99                         | 0.013          | 1.35          |\n| Typical Indian timbers       |                                  |                |               |\n| Allai                        | 8.34                             | 8.50           |               |\n| Aini                         | 5.83                             | 5.95           |               |\n| Alder                        | 3.61                             | 3.70           |               |\n| Amari                        | 6.13                             | 6.25           |               |\n| Amla                         | 7.85                             | 8.00           |               |\n| Amra                         | 4.41                             | 4.50           |               |\n| Anjan                        | 8.33                             | 8.50           |               |\n| Arjun                        | 7.99                             |                |               |\n| Ash                          | 7.06                             |                |               |\n| Axlewood                    | 8.82                             | 9.00           |               |\n| Bamboo                       | 7.70                             | 1.85           |               |\n| Baen                         | 7.70                             | 7.85           |               |\n| Bahera                       | 7.99                             | 8.15           |               |\n| Bakota                       | 4.21                             |                |               |\n| Balasu                       | 7.55                             | 7.70           |               |\n| Ballqi                       | 11.93                            | 10.00          |               |\n| Banati                       | 4.41                             | 4.50           |               |\n| Bentcak                      | 6.62                             | 6.75           |               |\n| Ber                          | 6.41                             | 7.05           |               |\n| Bhendi                       | 7.55                             | 7.70           |               |\n| Bijual                       | 1.85                             | 8.00           |               |\n| Birch                        | 6.13                             | 6.25           |               |\n| Black chualam                | 7.85                             | 8.00           |               |\n| Black locust                 | 8.34                             | 8.50           |               |\n| Blue gum                     | 8.34                             | 8.00           |               |\n| Blue pine                    | 5.05                             | 5.15           |               |\n| Bola                         | 6.42                             | 6.55           |               |\n| Bonlum                       | 5.20                             | 5.30           |               |\n| Bullet wood                  | 5.78                             | 8.95           |               |\n| Casuarina                    | 8.14                             | 8.50           |               |\n| Cedar                        | 6.42                             | 6.00           |               |\n| Champ                        | 4.85                             | 4.95           |               |\n| Chapluh                      | 5.05                             | 5.15           |               |\n| Chatain                      | 4.07                             | 4.15           |               |\n| Chileras                     | 6.62                             | 6.75           |               |\n| Chitauni                     | 6.42                             | 6.55           |               |\n| Chilla                       | 7.55                             | 10.00          |               |\n| Chir                         | 5.64                             | 5.75           |               |\n| Chulalam                     | 7.85                             | 8.00           |               |\n| Black Key-wood               | 7.05                             |                |               |\n| White (silver)              | 6.71                             |                |               |\n| Cinnamon                     | 6.42                             | 5.55           |               |\n| Cyprus                       | 5.05                             | 5.15           |               |\n| Deodar                       | 5.35                             | 5.45           |               |\n| Devdam                       | 7.06                             | 7.20           |               |\n| Dhaman                       |                                  |                |               |\n| G'flia lillO/DUll           | 7.70                             | 1.85           |               |\n| G'flWlaHlti                 | 7.60                             | 1.55           |               |\n| Dhup                         | 6.42                             | 6.55           |               |\n| Dilenia                      | 6.13                             | 6.00           |               |\n\n### Notes:\n- Specification for clay rooftop tiles.\n- Specification for polystyrene wall tiles.\n- Classification of commercial timbers and their zonal distribution.\n\n\n# IS : 875 ( Part 1 ) • 1987",
+    "source_code": "IS 875 Part 1",
+    "clause": "Table 1",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the provided table, what is the unit weight of normal concrete in kN/m³?",
+    "ground_truth": "24",
+    "context": "### Table of Unit Weights of Building Materials\n\n| Material                     | Unit Weight (kN/m³) |\n|------------------------------|----------------------|\n| Concrete (normal)            | 24                   |\n| Brickwork (solid)            | 18                   |\n| Brickwork (hollow)           | 15                   |\n| Steel (mild)                 | 78.5                 |\n| Timber (varies)              | 5 - 10               |\n\n### Mathematical Formulas\n\n1. **Dead Load Calculation**:\n\\[\nDL = \\sum (w_i \\cdot V_i)\n\\]\nwhere \\( DL \\) is the total dead load, \\( w_i \\) is the unit weight of the material, and \\( V_i \\) is the volume of the material.\n\n2. **Load Factor**:\n\\[\n\\gamma = \\frac{1.5 \\cdot DL}{\\text{Design Load}}\n\\]\n\n----\n\nThis document provides guidelines for calculating dead loads in building design, ensuring safety and compliance with standards.\n\n\n# IS : 875 ( Part 1 ) • 1987\n\n## CONTENTS\n\n| Clause No. | Title                                                                 | Page |\n|------------|-----------------------------------------------------------------------|------|\n| O          | FOREWORD                                                              | 3    |\n| 1          | SCOPE                                                                 | 4    |\n| 2          | BUILDING MATERIALS                                                    | 4    |\n|            | TABLE 1 UNIT WEIGHT OF BUILDING MATERIALS                            |      |\n| 1          | Acoustical material                                                  | 4    |\n| 2          | Aggregate, coarse                                                    | 4    |\n| 3          | Aggregate, fine                                                      | 4    |\n| 4          | Aggregate, organic                                                   | 4    |\n| 5          | Asbestos                                                             | 4    |\n| 6          | Asbestos cement building pipes                                         | 4    |\n| 7          | Asbestos cement gutters                                              | 5    |\n| 8          | Asbestos cement pressure pipes                                        | 5    |\n| 9          | Asbestos cement sheeting                                             | 5    |\n| 10         | Bitumen                                                              | 5    |\n| 11         | Blocks                                                               | 5    |\n| 12         | Boards                                                               | 5    |\n| 13         | Bricks                                                               | 6    |\n| 14         | Brick chips and broken bricks                                        | 6    |\n| 15         | Brick dust (SURKHI)                                                 | 6    |\n| 16         | Cast iron, manhole covers                                            | 7    |\n| 17         | Cast iron, manhole frames                                            | 7    |\n| 18         | Cast iron pipes                                                      | 7    |\n| 19         | Cement                                                               | 7    |\n| 20         | Cement concrete, plain                                               | 7    |\n| 21         | Cement concrete, prestressed                                         | 8    |\n| 22         | Cement concrete, reinforced                                          | 8    |\n| 23         | Cement concrete pipes                                                | 8    |\n| 24         | Cement mortar                                                        | 8    |\n| 25         | Cement plaster                                                      | 8    |\n| 26         | Cork                                                                | 8    |\n| 27         | Expanded metal                                                       | 8    |\n| 28         | Felt, bituminous for waterproofing and damp-proofing                | 9    |\n| 29         | Foam slag, foundry pumice                                           | 9    |\n| 30         | Glass                                                               | 9    |\n| 31         | Gutters, asbestos cement                                             | 9    |\n| 32         | Gypsum                                                              | 9    |\n| 33         | Iron                                                                | 9    |\n| 34         | Lime                                                                | 9    |\n| 35         | Linoleum                                                            | 10   |\n| 36         | Masonry brick                                                       | 10   |\n| 37         | Masonry, stone                                                       | 10   |\n| 38         | Mastic asphalt                                                      | 10   |\n| 39         | Metal sheeting, protected                                           | 10   |\n| 40         | Mortar                                                              | 10   |\n| 41         | Pipes                                                               | 11   |\n| 42         | Plaster                                                             | 16   |\n| 43         | Sheeting                                                            | 16   |\n| 44         | Slag wool                                                           | 17   |\n\n\n\n# IS : 875 (Part 1) - 1987\n\n## 1. Soils and Gravels\n- 45. Soils and gravels                                   17\n- 46. Steel sections                                     17\n- 47. Stone                                            25\n- 48. Tar, coal                                        25\n- 49. Thermal insulation                               25\n- 50. Terra cotta                                     26\n- 51. Terrazzo                                        26\n- 52. Tiles                                           26\n- 53. Timber                                          26\n- 54. Water                                           28\n- 55. Wood-wool building slabs                         28\n\n## 2. Building Parts and Components",
+    "source_code": "IS 875 Part 1",
+    "clause": "Table Of",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "What is the nominal thickness of cement concrete pipes as per the given table?",
+    "ground_truth": "The nominal thickness of cement concrete pipes is not specified in the given table.",
+    "context": "## TABLE 1 UNIT WEIGHT OF BUILDING MATERIALS\n\n| MATER'AL                                      | NOMINAL THICKNESS (mm) | WEIGHT (kN) | k per m³ |\n|-----------------------------------------------|-------------------------|--------------|-----------|\n| 21. Cement Concrete, Prestressed              | 20                      | 2400         |           |\n| 22. Cement Concrete, Reinforced               |                         |              |           |\n| - With 1 percent steel                        | 22.75 to 24.20          | 2310 to 2470 |           |\n| - With 2 percent steel                        | 22.25 to 24.80          | 2370 to 2510 |           |\n| - With 5 percent steel                        | 24.80 to 26.50          | 2530 to 2700 |           |\n| 23. Cement Concrete Pipes                      |                         |              |           |\n| 24. Cement Mortar                             | 20.40                   | 2080         |           |\n| 25. Cement Plaster                            | 20.40                   | 2080         |           |\n| 26. Cork                                      | 2.35                    | 240          |           |\n| 27. Expanded Metal (conforming to IS : 412-1975) |                         |              |           |\n\n## Reference for Expanded Metal\n\n| No | Size of Mesh | Nominal SWM (mm) | LWM (mm) | |\n|----|--------------|------------------|----------|---|\n| 1  | 100          | 250              | 0.000    | 3.05     |\n| 2  | 100          | 250              | 0.024    | 2.47     |\n| 3  | 100          | 250              | 0.016    | 1.60     |\n| 4  | 75           | 200              | 0.042    | 4.28     |\n| 5  | 75           | 200              | 0.032    | 3.29     |\n| 6  | 75           | 200              | 0.021    | 2.14     |\n| 7  | 40           | 115              | 0.050    | 8.02     |\n| 8  | 40           | 115              | 0.060    | 6.17     |\n| 9  | 40           | 75               | 0.060    | 6.17     |\n| 10 | 40           | 75               | 0.028    | 2.55     |\n| 11 | 40           | 115              | 0.039    | 4.01     |\n| 12 | 40           | 75               | 0.039    | 4.01     |\n| 13 | 40           | 115              | 0.020    | 2.04     |\n| 14 | 40           | 75               | 0.020    | 2.04     |\n| 15 | 25           | 75               | 0.054    | 5.53     |\n| 16 | 25           | 75               | 0.045    | 3.93     |\n| 17 | 25           | 75               | 0.028    | 2.51     |\n| 18 | 25           | 75               | 0.021    | 2.19     |\n| 19 | 20           | 60               | 0.070    | 7.15     |\n| 20 | 20           | 50               | 0.070    | 7.10     |\n| 21 | 20           | 60               | -        | -        |\n| 22 | 20           | 50               | 0.050    | 5.09     |\n| 23 | 20           | 60               | 0.050    | 3.63     |\n| 24 | 20           | 70               | 0.036    | 3.63     |\n| 25 | 20           | 60               | 0.036    | 2.18     |\n| 26 | 20           | 70               | 0.021    | -        |\n| 27 | 12\"          | 50               | 0.021    | 2.15     |\n| 28 | 12\"          | 40               | 0.050    | 5.04     |\n| 29 | 12.5\"        | 50               | 0.040    | 4.00     |\n| 30 | 12\"          | 50               | 0.030    | 3.13     |\n| 31 | 12.5\"        | 40               | 0.030    | 3.13     |\n| 32 | 12.5\"        | 25               | 0.025    | 2.50     |\n| 33 | 12\"          | 50               | 0.025    | 2.50     |\n| 34 | 10           | 0.050            | -        | 0.98     |\n| 35 | 10           | 40               | 0.035    | 3.59     |\n| 36 | 10           | 40               | 0.028    | 2.70     |\n\n*Code of practice for prestressed concrete (IS: 1343-1980).\n*Specification for expanded metal steel sheets for various purposes (IS: 412-1975).\n\n\n# IS : 875 ( Part 1 ) • 1987",
+    "source_code": "IS 875 Part 1",
+    "clause": "Table 1",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, what is the nominal size of the material referenced as \"Felt, Bituminous for Waterproofing and Damp-proofing\" and what is its light-weight moisture content (LWM) value?",
+    "ground_truth": "The nominal size of the material referenced as \"Felt, Bituminous for Waterproofing and Damp-proofing\" is 834 x 10^-6 m², and its light-weight moisture content (LWM) value is 0.08 kN/m³.",
+    "context": "## TABLE 1 UNIT WEIGHT OF BUILDING MATERIALS - Contd\n\n| Reference No. | Material                                 | Nominal Size (mm) | SWM (kN/m³) | LWM (kN/m³) |\n|---------------|------------------------------------------|--------------------|--------------|--------------|\n| 37            |                                          | 95                 | 0.0000       | 19           |\n| 38            |                                          | 95                 | 0.0028       | 28           |\n| 39            |                                          | 95                 | 0.0020       | 20           |\n| 40            |                                          | 6                  | 0.0074       | 7            |\n| 41            |                                          | 6                  | 0.0048       | 8            |\n| 42            |                                          | 6                  | 0.0018       | 10           |\n| 43            |                                          | 5                  | 0.0000       | 1            |\n| 44            |                                          | 3                  | 0.0041       | 4            |\n| 28            | Felt, Bituminous for Waterproofing and Damp-proofing (see IS 1322-1982) | | | |\n|               | Fibre base                              | 834 x 10^-6        | 0.08         |              |\n|               | Type 1 (Underlay)                      |                    |              |              |\n|               | Type 2 (Self-finished felt)            |                    |              |              |\n|               | Grade I                                 | 21.48 x 10^-1      | 2.19         |              |\n|               | Grade 2                                 | 30.21 x 10^-1      | 3.08         |              |\n|               | Hessian base                           |                    |              |              |\n|               | Type 3 (Self-finished felt)            |                    |              |              |\n|               | Grade 1                                 | 21 x 10^-1         | 2.23         |              |\n|               | Grade 2                                 | 57 x 10^-1         | 3.64         |              |\n| **NOTE 1**    | The weight of untreated base shall be taken in the dry condition. | | | |\n| **NOTE 2**    | The weights given above are indicative of the total weight of ingredients used in the manufacture of felt and not of the ingredients determined from a physical analysis of the finished material. | | | |\n| 19            | Foam Steel, Foundry Pumice              | 68S                | 700          | m³           |\n| 30            | Glass (see IS 2835-1977)                |                    |              |              |\n|               |                                          | 20                 | 0.0049       |              |\n|               |                                          | H                  | 0.0062       | 63           |\n|               |                                          |                    | 0.0074       | 75           |\n|               | Sheet                                    | 40                 | 0.008       | 100          |\n|               |                                          | 50                 | 0.0123       | 12           |\n|               |                                          | 55                 | 0.014       | 7            |\n|               |                                          | 65                 | 0.0167       | 170          |\n| 31            | Gutters, Asbestos Cement (see under Asbestos cement gutter in this table) | | | |\n| 32            | Gypsum                                   |                    |              |              |\n|               | Gypsum mortar                           | 1.75               | 1200         | m³           |\n|               | Gypsum powder                           | 1389 to 1725       | 1410 to 1760 |              |\n| 33            | Iron                                     |                    |              |              |\n|               | Pig Iron                                 | 7060               | 7200         |              |\n|               | Grey cast                                | 6895 to 6900       | 7030 to 7130 |              |\n|               | White cast                               | 7430 to 7700       | 7550 to 7720 |              |\n|               | Wrought                                   | 7550               | 7700         |              |\n| 34            | Lime                                      |                    |              |              |\n|               | Lime concrete with burnt clay aggregate  | 1880               | 1920         |              |\n\n**Specification for bitumen felts for waterproofing and damp-proofing (third revision).**\n**Specification for flat transparent sheet glass (SICOU tension).**\n\n\n# IS : 875 ( Part 1 ) - 1987",
+    "source_code": "IS 875 Part 1",
+    "clause": "Table 1",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "If a control room has a volume of 120 m³ and a total window area of 10 m², what is the value of the factor \\( \\alpha \\) that should be used to calculate the overpressure from an internal explosion in this room, according to the given text?",
+    "ground_truth": "The value of the factor \\( \\alpha \\) is determined based on the ratio of the total window area \\( A \\) to the volume \\( V \\) of the room. Using the given values, \\( A = 10 \\) m² and \\( V = 120 \\) m³, the factor \\( \\alpha \\) can be calculated as \\( \\alpha = \\frac{A}{V} = \\frac{10}{120} = \\frac{1}{12} \\). Therefore, the value of \\( \\alpha \\) is \\( \\frac{1}{12} \\).",
+    "context": "### 1.2.2 Explosion Effects in Control Rooms\n\nGas explosions may be caused, for example, by leaks in gas pipes (inclusive of pipes outside the room), evaporation from volatile liquids, or unintentional evaporation of substances from wall sheathings (for example, caused by fire).\n\n**Note 1** - The effect of explosions depends on the surrounding medium, the concentration of the explosion, the shape of the room, the possibilities of ventilation during the explosion, and the ductility and dynamic properties of the structure. In a room with little possibility for relief or the pressure from the explosion, very high pressures may occur.\n\nInternal overpressure from an internal explosion in a room of size comparable to residential rooms and with ventilation areas consisting of windows may be calculated from the following method:\n\na) The overpressure is assumed to depend on a factor \\( \\alpha \\), where \\( A \\) is the total window area in m², and \\( V \\) is the volume in m³ of the room considered.\n\n\n# Indian Standard Engineering Code",
+    "source_code": "IS 875 Part 5",
+    "clause": "1.2.2",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, which figures should be referred to for determining the absolute maximum and minimum temperatures that may be expected in different localities in the country?",
+    "ground_truth": "Figs. 1 and 2",
+    "context": "### 2.1.1 Temperature Variation\nThe temperature range varies for different regions and under different diurnal and seasonal conditions. The absolute maximum and minimum temperatures which may be expected in different localities in the country are indicated in Figs. 1 and 2 respectively. These may be used to provide in the design the maximum variations of temperature.",
+    "source_code": "IS 875 Part 5",
+    "clause": "2.1.1",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, how should the lateral earth pressure be evaluated when a portion or the whole of the soil is below the free water surface?",
+    "ground_truth": "According to the given text, the lateral earth pressure should be evaluated for the weight of the soil diminished by buoyancy and the full hydrostatic pressure.",
+    "context": "### 3.1 General Requirements\n3.1 In the case of structures or parts of structures below ground level, such as retaining walls and other walls in basement zones, the pressure exerted by soil or water or both shall be duly accounted for on the basis of established theories. Due allowance shall be made for possible surcharge from stationary or moving loads. When a portion or whole of the soil is below the free water surface, the lateral earth pressure shall be evaluated for weight of soil diminished by buoyancy and the full hydrostatic pressure.",
+    "source_code": "IS 875 Part 5",
+    "clause": "3.1",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, which two factors must be considered in structural analysis as per IS : 875 ( Part 5 ) - 1987?",
+    "ground_truth": "The two factors that must be considered in structural analysis as per IS : 875 ( Part 5 ) - 1987 are the temperature in relation to the initial temperature (T1) and the temperature gradient through the section.",
+    "context": "### 2.1.3 Structural Analysis\nThe structural analysis must take into account:\n- (a) the temperature in relation to the initial temperature (T1), and\n- (b) the temperature gradient through the section.\n\n----\n\n**Note:** The figures and specific numerical values referenced in the text are not included in this extraction.\n\n\n# IS : 875 ( Part 5 ) - 1987\n\n## 1. Introduction\nThis standard provides guidelines for the design of structures to resist wind loads. It is applicable to all types of structures and is intended to ensure safety and serviceability.\n\n## 2. Scope\nThis part of IS 875 covers the wind loads on buildings and structures. It provides the methodology for calculating wind loads and the factors to be considered in the design process.\n\n## 3. Definitions\n- **Wind Load**: The force exerted by wind on a structure.\n- **Basic Wind Speed (Vb)**: The speed of wind at a height of 10 m above ground level in open terrain.\n\n## 4. Wind Load Calculation\nThe wind load (W) can be calculated using the formula:\n\n\\[ W = q \\cdot A \\]\n\nWhere:\n- \\( W \\) = Wind load (N)\n- \\( q \\) = Wind pressure (N/m²)\n- \\( A \\) = Area subjected to wind (m²)",
+    "source_code": "IS 875 Part 5",
+    "clause": "2.1.3",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "Based on the provided text, which of the following standard codes is NOT mentioned as a reference in the given engineering code?",
+    "ground_truth": "IS 118",
+    "context": "### Table 2: Engineering Standards\n\n| Standard Code | Description                     |\n|---------------|---------------------------------|\n| IS 117        | General Engineering Practices    |\n| IS 118        | Material Specifications          |\n| IS 119        | Safety Guidelines                |\n\n## 6. References\n- Indian Standards (IS) documents.\n- Engineering textbooks and journals.\n\n## 7. Conclusion\nThis standard serves as a guideline for engineers to ensure quality and safety in engineering practices across various applications.\n\n\n# Indian Standard Engineering Code",
+    "source_code": "IS 875 Part 5",
+    "clause": "Table 2",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, which of the following load effects is NOT covered by Part 5 of the code?",
+    "ground_truth": "Seismic loads.",
+    "context": "### 0.3.2 Scope of Part 5\nThis code (Part 5) deals with loading and load effects (other than those covered in Parts 1 to 4, and seismic loads) due to:\n- Temperature changes\n- Internally generated stresses (due to creep, shrinkage, differential settlement, etc.) in the building and its components\n- Soil and hydrostatic pressure\n- Accidental loads, etc.\n\nThis part also includes guidance on load combinations.",
+    "source_code": "IS 875 Part 5",
+    "clause": "0.3.2",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, which types of loads must be considered when accounting for erection loads in structural engineering?",
+    "ground_truth": "According to the given text, all loads required to be carried by the structures or any part of it due to storage or positioning of construction materials and erection equipment, including all loads due to the operation of such equipment, must be considered as erection loads.",
+    "context": "### 2.1 Erection Loads\n\nAll loads required to be carried by the structures or any part of it due to storage or positioning of construction materials and erection equipment, including all loads due to operation of such equipment, shall be considered as erection loads. Proper provision shall be made, including temporary bracing, to take care of all stresses due to erection loads. The structure as a whole and all parts of the structure in conjunction with the temporary bracing shall be capable of sustaining these erection loads without exceeding the permissible stresses specified in respective codes of practice. Dead load, wind load, and such parts of imposed load as would be imposed on the structure during the period of erection shall be taken as acting together with erection loads.\n\n## 3. Accidental Loads",
+    "source_code": "IS 875 Part 5",
+    "clause": "2.1",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "What is the density of concrete according to the table?",
+    "ground_truth": "2400 kg/m³",
+    "context": "### Table 1: Material Properties\n\n| Material         | Density (kg/m³) | Compressive Strength (MPa) | Tensile Strength (MPa) |\n|------------------|------------------|-----------------------------|-------------------------|\n| Concrete         | 2400             | 30                          | 3                       |\n| Steel            | 7850             | 250                         | 400                     |\n| Wood             | 600              | 40                          | 60                      |",
+    "source_code": "IS 875 Part 5",
+    "clause": "Table 1",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, what is the value of fire load \\( q \\) when the thermal effect during fire is determined using the energy balance method?",
+    "ground_truth": "The value of fire load \\( q \\) is 121.15.",
+    "context": "## 8.2 Fire Effect During Fire\nThe thermal effect during fire may be determined from one of the following methods:\na) Time-temperature curve and the required fire resistance (minutes), or\nb) Energy balance method.\n\nIf the thermal effect during fire is determined from the energy balance method, the fire load is taken to be:\n\n\\[\nq = 121.15\n\\]",
+    "source_code": "IS 875 Part 5",
+    "clause": "8.2",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the Indian Standard Engineering Code provided, what is the range of time (in seconds) that the variable \\( t \\) can take based on the given table?",
+    "ground_truth": "The range of time \\( t \\) can take is between 0.1 seconds and 10 seconds.",
+    "context": "## Table of Values\n| Parameter | Value        |\n|-----------|--------------|\n| q         | kN/m²       |\n| Time      | (minutes)    |\n| Range     | 0.1 &#x3C; t &#x3C; 10s |\n\n## Figure\n**Figure 5**: Sketch showing the interval and period.\n\n\n# Indian Standard Engineering Code\n\n## 1. Fire Action\nWhere:\n- \\( f_j = \\) fire action (KJ per m² floor)\n- \\( t_b = \\) required fire resistance (minutes) (SI: IS 1642-1960).\n\n**Note:** The fire action is defined as the total quantity of heat produced by the complete combustion of all combustible material in the fire compartment, inclusive of stored goods and equipment together with building structures and building materials.\n\n## 7. Other Loads",
+    "source_code": "IS 875 Part 5",
+    "clause": "Table Of",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, which Indian Standard should be referred to for additional information on shop drawings for designs based on the use of welding?",
+    "ground_truth": "IS 962",
+    "context": "#### 1.7.1.2 Shop Drawings\nShop drawings, giving complete information necessary for the fabrication of the component parts of the structure including the location, type, size, length and detail of all welds and fasteners shall be prepared in advance of the actual fabrication. They shall clearly distinguish between shop and field rivets, bolts and welds. For additional information to be included on drawings for designs based on the use of welding, reference shall be made to appropriate Indian Standards. Shop drawings shall be made in conformity with IS 962. A marking diagram allotting distinct identification marks to each separate part of the steel work shall be prepared. The diagram shall be sufficient to ensure convenient assembly and erection at site.",
+    "source_code": "IS 800",
+    "clause": "1.7.1.2",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, under what condition can a rigid jointed multi-storey frame be considered as a non-sway frame?",
+    "ground_truth": "A rigid jointed multi-storey frame can be considered as a non-sway frame if in every individual storey, the deflection \\(\\delta\\) over a storey height \\(h\\) due to the notional horizontal loading satisfies the condition \\(\\frac{65A}{h} \\leq 2000\\).",
+    "context": "#### 4.1.2 Non-sway and Sway Frames\nFor the purpose of analysis and design, the structural frames are classified as non-sway and sway frames as given below:\n- a) **Non-sway frame** — One in which the transverse displacement of one end of the member relative to the other end is effectively prevented. This applies to triangulated frames and trusses or to frames where in-plane stiffness is provided by bracings, or by shear walls, or by floor slabs and roof decks secured horizontally to walls or to bracing systems parallel to the plane of loading and bending of the frame.\n\n- b) **Sway frame** — One in which the transverse displacement of one end of the member relative to the other end is not effectively prevented. Such members and frames occur in structures which depend on flexural action of members to resist lateral loads and sway, as in moment resisting frames.\n\n- c) A rigid jointed multi-storey frame may be considered as a non-sway frame if in every individual storey, the deflection \\( \\delta \\) over a storey height \\( h \\) due to the notional horizontal loading satisfies the following criteria:\n\\[\n\\frac{65A}{h} \\leq 2000\n\\]",
+    "source_code": "IS 800",
+    "clause": "4.1.2",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, what is the formula to calculate the stress in the weld due to shear force alone, and what does each variable in the formula represent?",
+    "ground_truth": "The stress in the weld due to shear force alone is given by:\n\n\\[\nf_{a} = \\frac{P}{t_{lw}}\n\\]\n\nWhere:\n- \\( P \\) = force transmitted (axial force or shear force \\( Q \\));\n- \\( t_{lw} \\) = effective throat thickness of weld, in mm.",
+    "context": "## 1.5 mm SPECIFIED SIZE\n\n### Figure 17\n**Fillet Welds on Square Edge of Plate or Round Toe of Rolled Section**\n\n| 18A Desirable | 18B Acceptable | 18C Not Acceptable |\n|---------------|----------------|---------------------|\n| Full Throat Thickness | Reduced Throat Thickness |                     |\n\n### Figure 18\n**Full Size Fillet Weld Applied to the Edge of a Plate or Section**\n\nThe stress in the weld due to shear force alone is given by:\n\n\\[\nf_{a} = \\frac{P}{t_{lw}}\n\\]\n\nWhere:\n- \\( L \\) = calculated normal stress due to axial force, in N/mm²;\n- \\( q \\) = shear stress, in N/mm²;\n- \\( P \\) = force transmitted (axial force or shear force \\( Q \\));\n- \\( t_{lw} \\) = effective throat thickness of weld, in mm;\n- \\( l_{W} \\) = effective length of weld, in mm.",
+    "source_code": "IS 800",
+    "clause": "1.5",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, what minimum joint rotation in radians must an ordinary concentrically braced frame (OCBF) be able to withstand without experiencing a degradation in strength and stiffness below the full yield value?",
+    "ground_truth": "0.02 radians",
+    "context": "#### 12.7.1.1\nOrdinary concentrically braced frames (OCBF) should be shown to withstand inelastic deformation corresponding to a joint rotation of at least 0.02 radians without degradation in strength and stiffness below the full yield value. Ordinary concentrically braced frames meeting the requirements of this section shall be deemed to satisfy the required inelastic deformation.",
+    "source_code": "IS 800",
+    "clause": "12.7.1.1",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, what does the axis 'u-u' represent in an angle section where the major axis does not coincide with the 'Z-Z' axis?",
+    "ground_truth": "The axis 'u-u' represents the major axis in an angle section where it does not coincide with the 'Z-Z' axis.",
+    "context": "## 1.8 Convention for Member Axes\n\nUnless otherwise specified, the convention used for member axes is as follows (see Fig. 1):\n\n- **a)** x-x along the member.\n- **b)** y-y an axis of the cross-section.\n- **1)** perpendicular to the flanges, and\n- **2)** perpendicular to the smaller leg in an angle section.\n- **c)** Z-Z an axis of the cross-section.\n- **1)** axis parallel to flanges, and\n- **2)** axis parallel to the smaller leg in angle section.\n- **d)** u-u major axis (when it does not coincide with z-z axis).\n- **e)** v-v minor axis (when it does not coincide with y-y axis).",
+    "source_code": "IS 800",
+    "clause": "1.8",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, what is the minimum distance for removing paint on either side of the joint when steel is delivered painted?",
+    "ground_truth": "The minimum distance for removing paint on either side of the joint is 50 mm.",
+    "context": "### 17.13.5.3 Fillet Welding\nField assembly and welding shall be executed in accordance with the requirements for shop fabrications excepting such as manifestly apply to shop conditions only. Where the steel has been delivered painted, the paint shall be removed for a distance of at least 50 mm on either side of the joint.",
+    "source_code": "IS 800",
+    "clause": "17.13.5.3",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the Indian Standard code clause provided, what is the maximum diameter of a gauge that should pass through a hole when the diameter of the rivet is 30 mm?",
+    "ground_truth": "The maximum diameter of a gauge that should pass through a hole when the diameter of the rivet is 30 mm is 2.0 mm less than the diameter of the hole.",
+    "context": "### 17.3.1 Holes in Assembly\nWhen holes are drilled in one operation through two or more separable parts, these parts, when so specified by the engineer, shall be separated after drilling and the burrs removed. Matching holes for rivets and black bolts shall register with each other so that a gauge of 1.5 mm or 2.0 mm (as the case may be, depending on whether the diameter of the rivet or bolt is less than or more than 25 mm) less in diameter than the diameter of the hole will pass freely through the assembled members in the direction at right angle to such members. Drilling done during assembly to align holes shall not distort the metal or enlarge the holes. Holes in adjacent parts shall match sufficiently well to permit easy entry of bolts. If necessary, holes except oversize or slotted holes may be enlarged to admit bolts, by moderate amount of reaming.",
+    "source_code": "IS 800",
+    "clause": "17.3.1",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "Given a bolt in a connection subjected to a factored tension force of 150 kN and a factored shear force of 120 kN, and knowing that the design shear strength \\( V_{of} \\) is 180 kN and the design tension strength \\( T_{af} \\) is 200 kN, does this bolt satisfy the combined shear and tension requirement as per the given clause?",
+    "ground_truth": "To determine if the bolt satisfies the requirement, we need to check if the following inequality holds:\n\n\\[\n\\frac{120}{180} + \\frac{150^2}{200^2} \\leq 1.0\n\\]\n\nCalculating each term:\n\n\\[\n\\frac{120}{180} = \\frac{2}{3} \\approx 0.6667\n\\]\n\n\\[\n\\frac{150^2}{200^2} = \\frac{22500}{40000} = \\frac{9}{16} = 0.5625\n\\]\n\nAdding these values together:\n\n\\[\n0.6667 + 0.5625 = 1.2292\n\\]\n\nSince \\( 1.2292 > 1.0 \\), the bolt does not satisfy the combined shear and tension requirement as per the given clause.",
+    "context": "## 10.4.6 Combined Shear and Tension\nBolts in a connection for which slip in the serviceability limit state shall be limited, which are subjected to a tension force, \\( T \\), and shear force, \\( V \\), shall satisfy:\n\n\\[\n\\frac{V_f}{V_{of}} + \\frac{T^2}{T_{af}} \\leq 1.0\n\\]\n\nwhere:\n- \\( V_f \\) = applied factored shear at design load,\n- \\( V_{of} \\) = design shear strength,\n- \\( T_a \\) = externally applied factored tension at design load,\n- \\( T_{af} \\) = design tension strength.",
+    "source_code": "IS 800",
+    "clause": "10.4.6",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, what does the higher partial safety factor (\\( \\gamma_{fi} \\)) account for in the estimation of applied actions and their effects?",
+    "ground_truth": "The higher partial safety factor (\\( \\gamma_{fi} \\)) accounts for the uncertainty in the estimation of the applied actions and their effects.",
+    "context": "### 13.2.3.1 Partial Safety Factor for Actions and Their Effects (\\( \\gamma_{fi} \\))\nUnless otherwise specified, the uncertainty in the estimation of the applied actions and their effects demands a higher partial safety factor.",
+    "source_code": "IS 800",
+    "clause": "13.2.3.1",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "Given a web with intermediate transverse stiffeners and \\( c/d = 0.8 \\), what is the value of \\( K \\) according to the provided standard?",
+    "ground_truth": "\\( K = 4.0 + \\frac{5.35}{(0.8)^2} = 4.0 + \\frac{5.35}{0.64} = 4.0 + 8.36 = 12.36 \\)",
+    "context": "### 1.8 Stiffeners\n- \\( K = 5.35 \\) when transverse stiffeners are provided only at supports\n- \\( K = 4.0 + \\frac{5.35}{(c/d)^2} \\) for \\( c/d &#x3C; 1.0 \\)\n- \\( K = 5.35 + \\frac{4.0}{(c/d)^2} \\) for \\( c/d \\geq 1.0 \\)\n\n## 2. Tension Field Method\n- The tension field method, based on the post-shear buckling strength, may be used for webs with intermediate transverse stiffeners, in addition to the transverse stiffeners at supports, provided the panels adjacent to the panel under tension field action, or the end posts provide anchorage for the tension fields and if \\( c/d \\geq 1.0 \\).",
+    "source_code": "IS 800",
+    "clause": "1.8",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "Based on the load calculations provided, what is the load on the columns for Floor 4 according to the Indian Standard code?",
+    "ground_truth": "The load on the columns for Floor 4 according to the Indian Standard code is 213.",
+    "context": "## Table of Loads on Columns at Different Floors\n\n| Floor No. | Actual Load Coming on Columns |\n|-----------|-------------------------------|\n| 1         | 30                            |\n| 2         | 40                            |\n| 3         | 50                            |\n| 4         | 50                            |\n| 5         | 45                            |\n| 6         | 50                            |\n| 7         | 40                            |\n| 8         | 40                            |\n| 9         | 40                            |\n| 10        | 40                            |\n| 11        | 40                            |\n| 12        | 55                            |\n\n## Load Calculations\n\n1. For Floor 2:\n\\[\n(30 + 40 - 0.1) = 63\n\\]\n\n2. For Floor 3:\n\\[\n(30 + 40 + 50) \\times (1) = 96\n\\]\n\n3. For Floor 4:\n\\[\n(30 + 40 + 50 + 50 - 0.4) = 213\n\\]\n\n4. For Floor 5:\n\\[\n(30 + 50 + 50 + 45 + 50 + 50) \\times (1) = 237\n\\]\n\n5. For Floor 6:\n\\[\n(30 + 40 + 50 + 50 + 45 + 50 + 50) \\times (1) = 261\n\\]\n\n6. For Floor 7:\n\\[\n(30 + 40 + 50 + 50 + 40 + 45 + 50 + 50) \\times (1 - 0.5) = 265\n\\]\n\n7. For Floor 8:\n\\[\n(30 + 40 + 50 + 50 + 40 + 45 + 50 + 55 + 55 + 70) \\times (1) = 327.5\n\\]\n\n8. For Floor 9:\n\\[\n(30 + 50 + 50 + 40 + 45 + 50) \\times (1) = 367.5\n\\]\n\nThese calculations are essential for the design of columns to ensure they can support the loads from the floors above.\n\n\n# Bureau of Indian Standards\n\n## Copyright\nThe Bureau of Indian Standards (BIS) holds the copyright of all its publications. No part of these publications may be reproduced in any form without prior written permission from BIS. This does not preclude the free use, in the course of implementing the standard, of necessary details, such as symbols and sizes, type or grade designations. Enquiries relating to copyright should be addressed to the Director (Publication), BIS.\n\n## Review of Indian Standards\nAmendments are issued to standards as the need arises based on comments. Standards are also reviewed periodically; a standard along with amendments is reaffirmed when such review indicates that no changes are needed. If the review indicates that changes are needed, it is taken up for revision. Users of Indian Standards should ascertain that they are in possession of the latest amendments or edition by referring to the latest issue of the ‘BIS Handbook’ and ‘Standards Monthly Additions’.\n\n## Amendments Issued Since\n| Amend No. | Date of Issue | Text Affected |\n|-----------|---------------|---------------|\n|           |               |               |\n\n## Headquarters\n**Bureau of Indian Standards**\nManak Bhavan, 9 Bahadur Shah Zafar Marg\nNew Delhi 110002\nTelegrams: Manaksanstha\nTelephones: 323 01 31, 323 33 75, 323 94 02 (Common to all offices)\n\n### Regional Offices\n| Region     | Address                                               | Telephone Numbers                |\n|------------|------------------------------------------------------|----------------------------------|\n| Central    | Manak Bhavan, 9 Bahadur Shah Zafar Marg, New Delhi  | 32376                            |\n| Eastern    | C.I.T. Scheme VII M, V.I.P. Road, Maniktola, Calcutta 700054 | 337 84 99, 337 85 61, 337 86 26, 337 9120 |\n| Northern   | 335-336, Sector 34-A, Chandigarh 160022             | 60 38 43, 60 20 2.5             |\n| Southern   | C.I.T. Campus, IV Cross Road, Chennai 600113        | 235 02 16, 235 04 42, 235 15 19, 235 23 1 |\n| Western    | Manakalaya, MIDC, Marol, Andheri (East), Mumbai 400093 | 832 92 95, 832 78 58, 832 78 91, 832 78 92 |\n\n### Branches\nAHMADABAD, BANGALORE, BHOPAL, BHUBANESHWAR, COIMBATORE, FARIDABAD, GUWAHATI, HYDERABAD, JAIPUR, KANPUR, NAGPUR, PATNA, PUNE.",
+    "source_code": "IS 875 Part 2",
+    "clause": "Table Of",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, which of the following would typically be considered an institutional building under Indian Standard Code 2.2.5?",
+    "ground_truth": "Hospitals would typically be considered an institutional building under Indian Standard Code 2.2.5.",
+    "context": "### 2.2.5\nThese shall include any building or a part thereof, which for purposes, such as medical or other treatment in case of persons suffering from physical and mental illness, disease or infirmity; care of infants, convalescents of aged persons and for penal or correctional detention in which the liberty of the inmates is restricted. Institutional buildings ordinarily provide sleeping accommodation for the occupants. It includes hospitals, sanitoria, custodial institutions or penal institutions like jails, prisons and reformatories.",
+    "source_code": "IS 875 Part 2",
+    "clause": "2.2.5",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the text, which revisions were made to the wind load provisions in the 1964 revision of the Code?",
+    "ground_truth": "In the 1964 revision, the wind pressure provisions were modified based on studies of wind phenomena and their effects on structures, and new clauses on wind loads for butterfly-type structures were included. Wind coefficients for sheeted roofs, both curved and sloping, were also modified.",
+    "context": "### 0.3 Code Overview\n\nThis Code was first published in 1957 for the guidance of civil engineers, designers, and architects associated with the planning and design of buildings. It included the provisions for the basic design loads (dead loads, live loads, wind loads, and seismic loads) to be assumed in the design of buildings.\n\nIn its first revision in 1964, the wind pressure provisions were modified based on studies of wind phenomena and their effects on structures, undertaken by a special committee in consultation with the Indian Meteorological Department. New clauses on wind loads for butterfly-type structures were included; wind coefficients for sheeted roofs, both curved and sloping, were modified; seismic load provisions were deleted (a separate code having been prepared), and the metric system of weights and measurements was adopted.",
+    "source_code": "IS 875 Part 2",
+    "clause": "0.3",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the Indian Standard code clause provided, what is the maximum area on which a concentrated load can be applied to roof coverings (excluding glass or transparent sheets made of fibre glass) to ensure it can carry an incidental load for maintenance purposes?",
+    "ground_truth": "The maximum area on which a concentrated load can be applied is 12.5 cm².",
+    "context": "### 4.2 Concentrated Load on Roof Coverings\nTo provide for loads incidental to maintenance, unless otherwise specified by the Engineer-in-Charge, all roof coverings (other than glass or transparent sheets made of fibre glass) shall be capable of carrying an incidental load of **concentrated on an area of 12.5 cm²** so placed as to produce maximum stresses in the covering. The intensity of the concentrated load may be reduced with the approval of the Engineer-in-Charge.",
+    "source_code": "IS 875 Part 2",
+    "clause": "4.2",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the Indian Standard IS 875 (Part 2) 1987, what is the minimum uniformly distributed imposed load measured on the plan area for a flat, sloping or curved roof with a slope up to and including 10 degrees and access provided?",
+    "ground_truth": "3.75 uniformly distributed over any span of one metre width of the roof slab and 9 uniformly distributed over the span of any beam or truss or wall.",
+    "context": "#### Table 3: Minimum Loads for Parapets and Balustrades\n| Element        | Load (kN/m)  |\n|----------------|---------------|\n| Parapets       |               |\n| Balustrades    |               |\n\n(Note: The specific values for loads in the tables are not provided in the extracted text and should be filled in as per the original document.)\n\n\n# IS 875 (Part 2) 1987\n\n## 6. LOADING EFFECTS DUE TO IMPACT AND VIBRATION\n\n6.0 The crane loads to be considered under imposed loads shall include the vertical loads, eccentricity effects induced by vertical loads, impact and vibration. The imposed loads specified in 3.1 shall be assumed to include adequate allowance for ordinary impact conditions. However, for structures carrying loads which induce impact or vibration, as far as possible, calculations shall be made for increase in the imposed load, due to impact or vibration. In the absence of sufficient data for...\n\n## TYPE OF ROOF\n\n| No. | TYPE OF ROOF                                   | UNIFORMLY DISTRIBUTED IMPOSED LOAD MEASURED ON PLAN AREA | MINIMUM IMPOSED LOAD MEASURED ON PLAN |\n|-----|------------------------------------------------|----------------------------------------------------------|---------------------------------------|\n| (1) | (2)                                            | (3)                                                      | (4)                                   |\n| i)  | Flat, sloping or curved roof slopes up to and including 10 degrees | a) Access provided                                      | 3.75 uniformly distributed over any span of one metre width of the roof slab and 9 uniformly distributed over the span of any beam or truss or wall |\n|     |                                                | b) Access not provided except for maintenance            | uniformly distributed over any span of one metre width of the roof slab and uniformly distributed over span of any beam or truss or wall |\n| ii) | Sloping roof with slope greater than 10 degrees | For roof membrane sheets or for every degree increase in slope over 10 degrees | Subject to a minimum of...          |\n| iii)| Curved roof with slope of line obtained by joining springing point to the crown with the horizontal, greater than 10 degrees | (0.75 - y) where y is the height of the highest point of the structure measured from its springing; and I = width of the roof singly curved and shorter of the two sides if doubly curved | Subject to a minimum of...          |\n\n**NOTE**: The loads given above do not include loads due to snow, rain, dust collection, etc. The roof shall be designed for imposed loads given above or for snow/rain load, whichever is greater.\n\n**NOTE 2**: For special types of roofs with highly permeable and absorbent material, the contingency of roof material increasing in weight due to absorption of moisture shall be provided for.\n\n\n# IS 875 (Part 2) 1987",
+    "source_code": "IS 875 Part 2",
+    "clause": "Table 3",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "If an electric overhead crane with a rigid mast for suspension of lifted weight is operating, what is the maximum percentage of the total weight that can be applied as a horizontal force on any one crane track rail, and in which direction can this force act?",
+    "ground_truth": "The maximum percentage of the total weight that can be applied as a horizontal force on any one crane track rail is -10 percent of the weight of the crab and the weight lifted by the crane. This force can act in either direction.",
+    "context": "## 6.3 Horizontal Forces\n\n### c) Horizontal Forces Transverse to Rails:\n1. **For electric overhead cranes with rigid mast for suspension of lifted weight (such as soaker crane, stripper crane, etc.):**\n- **Force:** -10 percent of weight of crab and the weight lifted by the cranes, acting on any one crane track rail, acting in either direction and equally distributed amongst all the wheels on one side of rail track.\n- **Note:** For frame analysis, this force shall be applied on one side of the frame at a time in either direction.\n\n2. **For all other electric overhead cranes and hand-operated cranes:**\n- **Force:** -5 percent of weight of crab and the weight lifted by the cranes, acting on any one crane track rail, acting in either direction and equally distributed amongst the wheels on one side of rail track.\n- **Note:** For the frame analysis, this force shall be applied on one side of the frame at a time in either direction.\n\n### d) Horizontal Traction Forces Along the Rails for Overhead Cranes:\n- **Force:** -5 percent of all static wheel loads.\n\nForces specified in (c) and (d) shall be considered as acting at the rail level and being appropriately transmitted to the supporting system. Gantry girders and their vertical supports shall be designed on the assumption that either of the horizontal forces in (c) and (d) may act at the same time as the vertical load.\n\n**NOTE:** For classification of cranes (1 to 4), the crane in the bay giving the worst effect shall be considered for the calculation of surge force.",
+    "source_code": "IS 875 Part 2",
+    "clause": "6.3",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, under what conditions should loads due to rainwater accumulation be considered separately from the roof loads in the design?",
+    "ground_truth": "Loads due to rainwater accumulation should be considered separately from the roof loads in the design on surfaces whose positioning, shape, and drainage systems are such as to make the accumulation of rainwater possible.",
+    "context": "### 4.3 Loads Due to Rain\nOn surfaces whose positioning, shape and drainage systems are such as to make accumulation of rainwater possible, loads due to such accumulation of water and the loads for the roof as given in Table 2 shall be considered separately and the more critical of the two shall be adopted in the design.",
+    "source_code": "IS 875 Part 2",
+    "clause": "4.3",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, what is the required load combination for an aisle where more than one crane is in operation or has provision for more than one crane in the future?",
+    "ground_truth": "The required load combination is for two adjacent cranes working in tandem with full load and with overloading according to 6.3(a).",
+    "context": "### 6.4.1\nIn an aisle, where more than one crane is in operation or has provision for more than one crane in future, the following load combinations shall be taken for vertical loading:\n- **Two adjacent cranes working in tandem** with full load and with overloading according to 6.3(a).",
+    "source_code": "IS 875 Part 2",
+    "clause": "6.4.1",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, how should the tractive force be considered when only one crane is in operation with no provision for future cranes?",
+    "ground_truth": "According to the given text, when only one crane is in operation with no provision for future cranes, the tractive force from only one crane shall be taken.",
+    "context": "### 6.4.3\n- **6.4.3.1** Where one crane is in operation with no provision for future crane, tractive force from only one crane shall be taken.\n- **6.4.3.2** Where more than one crane is in operation or there is provision for future crane, tractive force from two cranes giving maximum effect shall be considered.\n\n**NOTE:** Lateral surge force and longitudinal tractive force acting across and along the crane rail respectively, shall not be assumed to act simultaneously. However, if there is only one crane in the bay, the lateral and longitudinal forces may act together simultaneously with vertical loads.\n\n## 7. Other Loads",
+    "source_code": "IS 875 Part 2",
+    "clause": "6.4.3",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "According to the given text, what unit is used to describe the application of horizontal force to seats in grandstands and similar structures?",
+    "ground_truth": "per linear metre",
+    "context": "### 5.2 Grandstands and the Like\nGrandstands, stadia, assembly platforms, reviewing stands and the like shall be designed to resist a horizontal force applied to seats of **per linear metre**.\n\n----\n\n### Tables",
+    "source_code": "IS 875 Part 2",
+    "clause": "5.2",
+    "difficulty": "easy",
+    "why_naive_fails": "N/A",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "What are the design bond stress values for M25 grade concrete with plain bars as per IS 456?",
+    "ground_truth": "As per IS 456, Table 11, the design bond stress for M25 grade concrete with plain bars in tension is 1.4 N/mm². For deformed bars, the values are increased by 60 percent.",
+    "context": "",
+    "source_code": "IS 456",
+    "clause": "26.2.1.1",
+    "difficulty": "medium",
+    "why_naive_fails": "The term 'bond stress' appears in both IS 456 (concrete rebar bond) and IS 800 (steel bolt/weld connections). Naive RAG will mix results from both codes.",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "What is the minimum eccentricity to be considered in the design of a concrete column as per IS 456?",
+    "ground_truth": "As per IS 456 Clause 25.4, all columns shall be designed for minimum eccentricity equal to the unsupported length of column/500 plus lateral dimensions/30, subject to a minimum of 20 mm.",
+    "context": "",
+    "source_code": "IS 456",
+    "clause": "25.4",
+    "difficulty": "medium",
+    "why_naive_fails": "Both IS 456 (concrete columns) and IS 800 (steel columns) discuss 'eccentricity in columns'. Naive RAG retrieves a mix of both, confusing the LLM.",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "What is the effective length factor for a steel column with both ends fixed as per IS 800?",
+    "ground_truth": "As per IS 800 Table 11, for a column effectively held in position and restrained against rotation at both ends, the effective length factor is 0.65.",
+    "context": "",
+    "source_code": "IS 800",
+    "clause": "Table 11",
+    "difficulty": "medium",
+    "why_naive_fails": "'Effective length of columns' is a concept in BOTH IS 456 and IS 800 with different tables and values. Without domain routing, Naive RAG pulls concrete column values for a steel question.",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "What are the deflection limits for steel beams under imposed loads as per IS 800?",
+    "ground_truth": "As per IS 800 Table 6, the maximum allowable deflection for beams due to imposed load (live load) is span/300 for beams supporting brittle finishes, and span/240 for other beams.",
+    "context": "",
+    "source_code": "IS 800",
+    "clause": "Table 6",
+    "difficulty": "medium",
+    "why_naive_fails": "'Deflection limits' appears in both IS 456 (concrete beams: span/250) and IS 800 (steel beams: span/300). Without routing, Naive RAG mixes both values.",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "What is the terrain category classification for a building in a city center for wind load calculation as per IS 875 Part 3?",
+    "ground_truth": "As per IS 875 Part 3, a building in a city center with numerous closely spaced tall buildings falls under Terrain Category 4, which has the highest surface roughness.",
+    "context": "",
+    "source_code": "IS 875 Part 3",
+    "clause": "5.3.2.1",
+    "difficulty": "medium",
+    "why_naive_fails": "'Building classification' and 'categories' are mentioned across multiple IS codes. Naive RAG might pull seismic zone categories (IS 1893) or occupancy categories (IS 875 Part 2) instead of terrain categories.",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "What is the importance factor for a hospital building in seismic design as per IS 1893?",
+    "ground_truth": "As per IS 1893 Part 1, Table 8, the importance factor (I) for important service and community buildings such as hospitals is 1.5.",
+    "context": "",
+    "source_code": "IS 1893 Part 1",
+    "clause": "Table 8",
+    "difficulty": "medium",
+    "why_naive_fails": "'Importance factor' exists in both IS 1893 (seismic) and IS 875 Part 3 (wind loads) with different values and purposes. Naive RAG confuses the two.",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "What is the response reduction factor R for an ordinary moment resisting RC frame as per IS 1893?",
+    "ground_truth": "As per IS 1893 Part 1, Table 9, the response reduction factor R for an ordinary moment resisting frame (OMRF) in RC buildings is 3.0.",
+    "context": "",
+    "source_code": "IS 1893 Part 1",
+    "clause": "Table 9",
+    "difficulty": "medium",
+    "why_naive_fails": "'Moment resisting frame' is discussed in both IS 1893 (seismic factors) and IS 800 (steel frame design). Naive RAG retrieves steel connection details instead of seismic reduction factors.",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "What is the shape coefficient for snow load on a pitched roof with slope of 30 degrees as per IS 875 Part 4?",
+    "ground_truth": "As per IS 875 Part 4, for a mono-pitch or duo-pitch roof, the shape coefficient μ depends on the roof slope. For a slope of 30 degrees, the shape coefficient μ₁ is 0.67 for the undrifted case.",
+    "context": "",
+    "source_code": "IS 875 Part 4",
+    "clause": "5.1",
+    "difficulty": "medium",
+    "why_naive_fails": "'Roof slope coefficients' appear in IS 875 Part 3 (wind pressure coefficients) and IS 875 Part 4 (snow shape coefficients). Naive RAG retrieves wind coefficients when the question is about snow.",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "What are the imposed load values for a residential building floor as per IS 875 Part 2?",
+    "ground_truth": "As per IS 875 Part 2, the uniformly distributed imposed load on floors of residential buildings (dwelling houses) is 2.0 kN/m².",
+    "context": "",
+    "source_code": "IS 875 Part 2",
+    "clause": "Table 1",
+    "difficulty": "medium",
+    "why_naive_fails": "'Load on floors' is discussed in IS 875 Part 1 (dead loads), Part 2 (imposed loads), and Part 5 (load combinations). Without routing, Naive RAG retrieves dead load unit weights instead of imposed load values.",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "What is the minimum percentage of steel reinforcement required in a concrete slab as per IS 456?",
+    "ground_truth": "As per IS 456 Clause 26.5.2.1, the minimum reinforcement in either direction in slabs shall not be less than 0.15 percent of the total cross-sectional area for Fe 415 steel, and 0.12 percent for Fe 500 steel.",
+    "context": "",
+    "source_code": "IS 456",
+    "clause": "26.5.2.1",
+    "difficulty": "medium",
+    "why_naive_fails": "'Minimum steel percentage' and 'reinforcement' appear heavily in IS 456 (concrete), but 'minimum thickness of steel' also appears in IS 800. Naive RAG confuses steel reinforcement in concrete with structural steel member design.",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "What is the unit weight of reinforced concrete to be used for dead load calculation as per IS 875 Part 1?",
+    "ground_truth": "As per IS 875 Part 1, the unit weight of reinforced concrete for dead load calculation is 25 kN/m³.",
+    "context": "",
+    "source_code": "IS 875 Part 1",
+    "clause": "Table 1",
+    "difficulty": "medium",
+    "why_naive_fails": "'Reinforced concrete' is the primary subject of IS 456. Naive RAG will retrieve concrete design clauses instead of the dead load unit weight table from IS 875 Part 1.",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "What is the maximum allowable slenderness ratio for a steel compression member as per IS 800?",
+    "ground_truth": "As per IS 800 Clause 3.8, the maximum effective slenderness ratio for a member carrying compressive loads resulting from dead and imposed loads shall not exceed 180.",
+    "context": "",
+    "source_code": "IS 800",
+    "clause": "3.8",
+    "difficulty": "medium",
+    "why_naive_fails": "'Slenderness ratio' for columns is discussed in both IS 456 (concrete columns, limited to l/b ratios) and IS 800 (steel members, limited to KL/r ratios). Without routing, the values get mixed.",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "What load combination should be used for checking stability against overturning as per IS 875 Part 5?",
+    "ground_truth": "As per IS 875 Part 5, for checking stability against overturning, the load combination is 0.9 DL + 1.5 WL (or EL), where the reduced dead load factor of 0.9 accounts for the stabilizing effect being potentially less than full dead load.",
+    "context": "",
+    "source_code": "IS 875 Part 5",
+    "clause": "Table 18",
+    "difficulty": "medium",
+    "why_naive_fails": "'Overturning' and 'stability' are discussed in IS 1893 (seismic overturning moments) and IS 875 Part 5 (load combinations). Naive RAG retrieves seismic base shear clauses instead of load combination tables.",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "What is the design compressive stress for M30 grade concrete in limit state method as per IS 456?",
+    "ground_truth": "As per IS 456, the design compressive strength of concrete is 0.446 fck. For M30 concrete, fck = 30 N/mm², so the design compressive stress is 0.446 × 30 = 13.38 N/mm².",
+    "context": "",
+    "source_code": "IS 456",
+    "clause": "38.1",
+    "difficulty": "medium",
+    "why_naive_fails": "'Compressive strength' and 'design stress' are discussed in both IS 456 (concrete) and IS 800 (steel buckling stress). Without routing, Naive RAG retrieves steel buckling curves for a concrete question.",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "What is the probability factor k1 for a 100-year return period for wind speed calculation as per IS 875 Part 3?",
+    "ground_truth": "As per IS 875 Part 3, Table 1, the probability factor (risk coefficient) k1 for a 100-year mean return period for general buildings and structures is 1.07.",
+    "context": "",
+    "source_code": "IS 875 Part 3",
+    "clause": "Table 1",
+    "difficulty": "medium",
+    "why_naive_fails": "'Return period' and 'probability factors' appear in IS 875 Part 3 (wind), IS 875 Part 4 (snow), and IS 1893 (seismic). Without domain routing, Naive RAG retrieves seismic zone factors or snow load return periods instead.",
+    "why_agentic_fails": "N/A"
+  },
+  {
+    "question": "What amendments were introduced in IS 456 after the 2001 Bhuj earthquake in Gujarat to improve seismic safety of concrete structures?",
+    "ground_truth": "After the 2001 Bhuj earthquake, major amendments to IS 456:2000 included mandatory ductile detailing requirements for seismic zones III, IV and V, special confining reinforcement in columns, and cross-referencing with IS 13920 for ductile detailing of RC structures. The 2021 reaffirmation maintained these seismic provisions.",
+    "context": "",
+    "source_code": "cross-domain",
+    "clause": "N/A",
+    "difficulty": "hard",
+    "why_agentic_fails": "This is a HISTORICAL question about code evolution. Our database only contains the current text of IS 456, not the history of its amendments. CRAG should detect that retrieved clauses don't answer the question and trigger a Web Search."
+  },
+  {
+    "question": "For a 10-storey RC building in Seismic Zone IV on medium soil, what is the design base shear coefficient Ah if the natural period is 0.8 seconds?",
+    "ground_truth": "Using IS 1893 Part 1: Zone factor Z = 0.24 (Zone IV), Importance factor I = 1.0 (normal building), Response reduction factor R = 5.0 (SMRF), Sa/g for medium soil at T = 0.8s is approximately 1.67. Therefore Ah = (Z/2) × (I/R) × (Sa/g) = (0.24/2) × (1.0/5.0) × 1.67 = 0.04. The design base shear coefficient is approximately 0.04.",
+    "context": "",
+    "source_code": "IS 1893 Part 1",
+    "clause": "6.4.2",
+    "difficulty": "hard",
+    "why_agentic_fails": "This requires MULTI-STEP CALCULATION combining zone factor table, soil type table, response spectrum curve, AND the Ah formula. The Router retrieves individual clauses but Qwen may hallucinate intermediate values. Self-RAG's hallucination grader should catch numerical errors."
+  },
+  {
+    "question": "Compare the load combination for dead load + live load + wind load as per IS 875 Part 5 with the load combination for dead load + live load + earthquake as per IS 1893. Are the partial safety factors the same?",
+    "ground_truth": "No, they are not the same. As per IS 875 Part 5, the load combination for DL + IL + WL is 1.2(DL + IL + WL). As per IS 1893, the load combination for DL + IL + EL is 1.2(DL + IL ± EL). While both use a factor of 1.2, earthquake loads have a ± sign indicating reversal effects. Additionally, IS 1893 specifies that when earthquake is considered, the full imposed load need not be taken on all floors.",
+    "context": "",
+    "source_code": "cross-domain",
+    "clause": "N/A",
+    "difficulty": "hard",
+    "why_agentic_fails": "This requires searching TWO different domains (loads AND earthquake) simultaneously and COMPARING their provisions. Our Router only picks ONE tool per query. Self-RAG should detect the answer is incomplete and rewrite the question to query the second domain."
+  },
+  {
+    "question": "What is the current NBC (National Building Code of India) 2016 recommendation for fire resistance rating of structural steel columns in a building taller than 15 meters?",
+    "ground_truth": "As per NBC 2016 Part 4 (Fire and Life Safety), structural steel columns in buildings exceeding 15 meters in height generally require a minimum fire resistance rating of 2 hours. The exact rating depends on the occupancy classification and building height as specified in Table 3 of Part 4.",
+    "context": "",
+    "source_code": "NBC 2016",
+    "clause": "Part 4, Table 3",
+    "difficulty": "hard",
+    "why_agentic_fails": "NBC (National Building Code) is NOT in our database at all. We only have IS codes. CRAG must detect that Qdrant returned completely irrelevant results and trigger a Web Search to find NBC fire resistance provisions."
+  },
+  {
+    "question": "For a building site in Manali, Himachal Pradesh at an altitude of 2050 meters, should the roof be designed for snow load as per IS 875 Part 4 or imposed load as per IS 875 Part 2? Which one governs?",
+    "ground_truth": "As per IS 875 Part 4, Clause 1, roofs should be designed for the actual load due to snow or the imposed loads specified in IS 875 Part 2, whichever is more severe. For Manali at 2050m altitude, the characteristic ground snow load s₀ from Annex A maps would be approximately 2.5-3.5 kPa, and with shape coefficient μ, the snow load on roof is likely to exceed the imposed load of 0.75 kN/m² for inaccessible roofs. Therefore, snow load governs.",
+    "context": "",
+    "source_code": "cross-domain",
+    "clause": "N/A",
+    "difficulty": "hard",
+    "why_agentic_fails": "This requires cross-referencing IS 875 Part 4 (snow loads for Manali altitude) with IS 875 Part 2 (imposed loads on roofs) and making a judgment. Even if retrieval works, the LLM needs altitude-specific data from Annex A maps which may not be in text chunks. Self-RAG should detect if the answer is unsupported."
+  },
+  {
+    "question": "What is the difference between the limit state design philosophy in IS 800:2007 and the earlier working stress method in IS 800:1984?",
+    "ground_truth": "IS 800:1984 followed the working stress method (WSM/allowable stress design) where stresses in members under service loads were kept below permissible stress values. IS 800:2007 shifted to the limit state method (LSM) where structures are designed considering both ultimate limit states (strength, stability, fatigue) and serviceability limit states (deflection, vibration). LSM uses partial safety factors for loads and materials, providing a more rational and economical design approach.",
+    "context": "",
+    "source_code": "IS 800",
+    "clause": "N/A",
+    "difficulty": "hard",
+    "why_agentic_fails": "Our database only contains IS 800:2007. The 1984 version is NOT indexed. CRAG should detect that retrieved context only discusses the current code and trigger Web Search to find information about the older 1984 edition for comparison."
+  },
+  {
+    "question": "If the basic wind speed for a coastal city is 50 m/s as per IS 875 Part 3, but recent cyclone data suggests actual speeds of 65 m/s, what provisions does the code have for exceeding design wind speeds?",
+    "ground_truth": "IS 875 Part 3 Clause 5.2 provides the basic wind speed map, but the code also allows for cyclonic storm provisions in Clause 5.3.3 and Annex A. For important post-disaster buildings in cyclone-prone areas, a higher probability factor k1 can be used. Additionally, IS 875 Part 3 recommends that for critical structures, site-specific wind studies may be conducted. The code does not directly address climate change projections but allows engineers to apply higher return period factors.",
+    "context": "",
+    "source_code": "IS 875 Part 3",
+    "clause": "5.3.3",
+    "difficulty": "hard",
+    "why_agentic_fails": "This question is DELIBERATELY TRICKY. It asks about exceeding design values, which is a judgment call, not a simple clause lookup. The agent might retrieve basic wind speed tables and hallucinate an answer. Self-RAG's hallucination grader should catch unsupported claims, and CRAG should trigger web search for supplementary cyclone provisions."
+  },
+  {
+    "question": "How does the Indian code IS 1893 compare with international codes like Eurocode 8 or ASCE 7 in terms of seismic zone classification methodology?",
+    "ground_truth": "IS 1893 divides India into 4 seismic zones (II to V) based on expected seismic intensity with zone factors ranging from 0.10 to 0.36. Eurocode 8 uses peak ground acceleration (PGA) contour maps with a probabilistic approach based on 475-year return period. ASCE 7 uses spectral acceleration maps (Ss and S1) with site-specific ground motion procedures. IS 1893 is simpler with discrete zones, while international codes use continuous PGA/spectral maps for more precise hazard characterization.",
+    "context": "",
+    "source_code": "cross-domain",
+    "clause": "N/A",
+    "difficulty": "hard",
+    "why_agentic_fails": "Eurocode 8 and ASCE 7 are completely OUTSIDE our database. Our database only contains Indian IS codes. CRAG must detect that retrieved context contains zero information about Eurocode or ASCE and trigger Web Search to find the international comparison."
+  }
+]
